@@ -1,0 +1,1923 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Tworzenie stron internetowych w ASP.NET 1.1">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/pl-aspnet1.1-avril-2004/zalaczniki---narzedzia-do-tworzenia-aplikacji-internetowych.html">
+      
+      
+        <link rel="prev" href="komponenty-serwerowe-asp---3.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>10. Załączniki – Narzędzia do tworzenia aplikacji internetowych - Tworzenie stron internetowych w ASP.NET 1.1</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Tworzenie stron internetowych w ASP.NET 1.1";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#10-zaaczniki-narzedzia-do-tworzenia-aplikacji-internetowych" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Tworzenie stron internetowych w ASP.NET 1.1" class="md-header__button md-logo" aria-label="Tworzenie stron internetowych w ASP.NET 1.1" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Tworzenie stron internetowych w ASP.NET 1.1
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              10. Załączniki – Narzędzia do tworzenia aplikacji internetowych
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Przełącz na tryb ciemny"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Przełącz na tryb ciemny" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Przełącz na tryb jasny"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Przełącz na tryb jasny" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/pl-aspnet1.1-avril-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Tworzenie stron internetowych w ASP.NET 1.1" class="md-nav__button md-logo" aria-label="Tworzenie stron internetowych w ASP.NET 1.1" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Tworzenie stron internetowych w ASP.NET 1.1
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/pl-aspnet1.1-avril-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Witamy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="wprowadzenie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="podstawy.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Podstawy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="wprowadzenie-do-tworzenia-stron-internetowych--aspnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Wprowadzenie do tworzenia stron internetowych  ASP.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="podstawy-tworzenia-aplikacji-aspnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Podstawy tworzenia aplikacji ASP.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="zarzadzanie-interfejsem-uzytkownika.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Zarządzanie interfejsem użytkownika
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklady.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Przykłady
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="komponenty-serwerowe-asp---1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Komponenty serwerowe ASP – 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="komponenty-serwera-asp---2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Komponenty serwera ASP – 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="komponenty-serwerowe-asp---3.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Komponenty serwerowe ASP – 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Załączniki – Narzędzia do tworzenia aplikacji internetowych
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="zalaczniki---narzedzia-do-tworzenia-aplikacji-internetowych.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Załączniki – Narzędzia do tworzenia aplikacji internetowych
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#101-serwery-www-przegladarki-jezyki-skryptowe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1. Serwery WWW, przeglądarki, języki skryptowe
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#102-gdzie-znalezc-narzedzia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2. Gdzie znaleźć narzędzia
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#103-easyphp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3. EasyPHP
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10.3. EasyPHP">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1031-konfiguracja-interpretera-php" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3.1. Konfiguracja interpretera PHP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1032-administracja-serwerem-apache" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3.2. Administracja serwerem Apache
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1033-plik-konfiguracyjny-serwera-apache-o-nazwie-htpdconf-htpdconf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3.3. Plik konfiguracyjny serwera Apache o nazwie [htpd.conf] htpd.conf
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1034-zarzadzanie-mysql-za-pomoca-phpmyadmin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3.4. Zarządzanie MySQL za pomocą PhpMyAdmin
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#104-php" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.4. PHP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#105-perl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.5. PERL
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#106-vbscript-javascript-perlscript" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.6. Vbscript, Javascript, Perlscript
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#107-java" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.7. JAVA
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#108-serwer-apache" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.8. Serwer Apache
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10.8. Serwer Apache">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1081-konfiguracja" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.8.1. Konfiguracja
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1082-link-php-apache" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.8.2. Link PHP – Apache
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1083-link-perl-apache" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.8.3. Link PERL-APACHE
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#109-serwer-pws" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.9. Serwer PWS
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10.9. Serwer PWS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1091-instalacja-serwera-t" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.9.1. Instalacja serwera t
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1092-wstepne-testy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.9.2. Wstępne testy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1093-link-php-pws" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.9.3. Link PHP – PWS
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1010-tomcat-serwlety-java-i-strony-jsp-java-server-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.10. Tomcat: serwlety Java i strony JSP (Java Server Pages)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10.10. Tomcat: serwlety Java i strony JSP (Java Server Pages)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#10101-instalacja" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.10.1. Instalacja
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10102-uruchamianiezamykanie-serwera-www-tomcat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.10.2. Uruchamianie/zamykanie serwera WWW Tomcat
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1011-jbuilder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.11. Jbuilder
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1012-serwer-www-cassini" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.12. Serwer WWW Cassini
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="toc67828559" name="toc67828559" class="odt-bookmark-anchor"></span>
+<span id="toc57014790" name="toc57014790" class="odt-bookmark-anchor"></span>
+<span id="toc18463275" name="toc18463275" class="odt-bookmark-anchor"></span>
+<span id="toc14772370" name="toc14772370" class="odt-bookmark-anchor"></span></p>
+<h1 id="10-zaaczniki-narzedzia-do-tworzenia-aplikacji-internetowych">10. <span style="color: #365f91">Załączniki – Narzędzia do tworzenia aplikacji internetowych</span></h1>
+<p>W tym miejscu wskazujemy, gdzie znaleźć i jak zainstalować bezpłatne narzędzia umożliwiające tworzenie aplikacji internetowych w językach Java, PHP, ASP oraz asp.net. Niektóre narzędzia przeszły aktualizacje i może się zdarzyć, że podane tutaj wyjaśnienia nie będą już pasowały do najnowszych wersji. W takim przypadku czytelnik będzie musiał dostosować się do nowych warunków... :</p>
+<ul>
+  <li>nowoczesna <b>przeglądarka </b>obsługująca format XML. Przykłady zawarte w kursie zostały przetestowane w przeglądarce Internet Explorer 6.
+  </li>
+  <li>najnowsza wersja <b>JDK </b>(Java Development Kit). Pakiet JDK zawiera wtyczkę Java 1.4 dla przeglądarek, która umożliwia im wyświetlanie apletów Java korzystających z JDK 1.4.
+  </li>
+  <li><b>środowisko programistyczne Java </b>do pisania serwletów Java. W tym przypadku jest to JBuilder 7.
+  </li>
+  <li><b>serwery internetowe</b>: Apache, PWS (Personal Web Server, Cassini), Tomcat.
+    <ul>
+      <li>Apache może być wykorzystywany do tworzenia aplikacji internetowych w języku PERL (Practical Extracting and Reporting Language) lub PHP (Personal Home Page)
+      </li>
+      <li>PWS może być wykorzystywany do tworzenia aplikacji internetowych w języku ASP (Active Server Pages) lub PHP na platformach Windows. Cassini umożliwia tworzenie aplikacji w języku ASP.NET.
+      </li>
+      <li>Tomcat służy do tworzenia aplikacji internetowych przy użyciu serwletów Java lub stron JSP (Java Server Pages)
+      </li>
+    </ul>
+  </li>
+  <li><b>system zarządzania bazą danych</b>: MySQL
+  </li>
+  <li><b>EasyPHP</b>: narzędzie łączące serwer WWW Apache, język PHP oraz SGBD MySQL
+  </li>
+</ul>
+
+<p><span id="toc67828560" name="toc67828560" class="odt-bookmark-anchor"></span>
+<span id="toc57014791" name="toc57014791" class="odt-bookmark-anchor"></span>
+<span id="toc18463276" name="toc18463276" class="odt-bookmark-anchor"></span>
+<span id="toc14772371" name="toc14772371" class="odt-bookmark-anchor"></span></p>
+<h2 id="101-serwery-www-przegladarki-jezyki-skryptowe">10.1. <span style="color: #4f81bd">Serwery WWW, przeglądarki, języki skryptowe</span></h2>
+<ol>
+  <li>Główne serwery WWW 
+  </li>
+</ol>
+<ul>
+  <li>Apache (Linux, Windows)
+  </li>
+  <li>Interner Information Server IIS (NT), Personal Web Server PWS (Windows 9x), Cassini (platformy .NET)
+  </li>
+</ul>
+<ol>
+  <li>Główne przeglądarki
+  </li>
+</ol>
+<ul>
+  <li>Internet Explorer (Windows)
+  </li>
+  <li>Netscape (Linux, Windows)
+  </li>
+  <li>Mozilla (Linux, Windows)
+  </li>
+  <li>Opera (Linux, Windows)
+  </li>
+</ul>
+<ol>
+  <li>Języki skryptowe po stronie serwera
+  </li>
+</ol>
+<ul>
+  <li>VBScript (IIS, PWS)
+  </li>
+  <li>JavaScript (IIS, PWS)
+  </li>
+  <li>Perl (Apache, IIS, PWS)
+  </li>
+  <li>PHP (Apache, IIS, PWS)
+  </li>
+  <li>Java (Apache, Tomcat)
+  </li>
+  <li>Języki .NET
+  </li>
+</ul>
+<ol>
+  <li>Języki skryptowe po stronie przeglądarki
+  </li>
+</ol>
+<ul>
+  <li>VBScript (IE)
+  </li>
+  <li>JavaScript (IE, Netscape)
+  </li>
+  <li>PerlScript (IE)
+  </li>
+  <li>Java (IE, Netscape)
+  </li>
+</ul>
+
+<p><span id="toc67828561" name="toc67828561" class="odt-bookmark-anchor"></span>
+<span id="toc57014792" name="toc57014792" class="odt-bookmark-anchor"></span>
+<span id="toc18463277" name="toc18463277" class="odt-bookmark-anchor"></span>
+<span id="toc14772372" name="toc14772372" class="odt-bookmark-anchor"></span></p>
+<h2 id="102-gdzie-znalezc-narzedzia">10.2. <span style="color: #4f81bd">Gdzie znaleźć narzędzia</span></h2>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Netscape
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.netscape.com/ (link do plików do pobrania)</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Internet Explorer
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.microsoft.com/windows/ie/default.asp</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>Mozilla
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.mozilla.org</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>PHP
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.php.net</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Active PERL
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.activestate.com</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Vbscript, Javascript
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://msdn.microsoft.com/scripting (kliknij link „skrypt Windows”)</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>JAVA
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://java.sun.com/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Apache
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.apache.org/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>PWS
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>zawarte w pakiecie opcjonalnym NT 4.0 dla systemu Windows 95</b></div><div style="margin:0 0 0.5em 0"><b>zawarte w pakiecie CD dla systemu Windows 98</b></div><div style="margin:0 0 0.5em 0"><b>http://www.microsoft.com/ntserver/nts/downloads/recommended/NT4OptPk/win95.asp</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>IIS (windows NT/2000)
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.microsoft.com</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>Tomcat
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://jakarta.apache.org/tomcat/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>JBuilder
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.borland.com/jbuilder/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>EasyPHP
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.easyphp.org/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>Cassini
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.asp.net</b></div></td></tr></table>
+
+<p><span id="toc67828562" name="toc67828562" class="odt-bookmark-anchor"></span>
+<span id="toc57014793" name="toc57014793" class="odt-bookmark-anchor"></span>
+<span id="toc18463278" name="toc18463278" class="odt-bookmark-anchor"></span>
+<span id="toc14772373" name="toc14772373" class="odt-bookmark-anchor"></span></p>
+<h2 id="103-easyphp">10.3. <span style="color: #4f81bd">EasyPHP</span></h2>
+<p>Ta aplikacja jest bardzo praktyczna, ponieważ w jednym pakiecie zawiera:</p>
+<ul>
+  <li>serwer WWW Apache
+  </li>
+  <li>interpreter PHP
+  </li>
+  <li>SGBD MySQL (3.23.x)
+  </li>
+  <li>narzędzie do zarządzania MySQL: PhpMyAdmin
+  </li>
+</ul>
+
+<p>Aplikacja instalacyjna ma następujący wygląd:</p>
+<p><img src="images/100000000000020A0000005234161DCB.png" width="522" height="82" style="width:13.811cm;height:2.17cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000020A0000005234161DCB.png" /></p>
+<p>Instalacja pliku EasyPHP przebiega bez problemów, a w systemie plików tworzona jest struktura katalogów:</p>
+<p><img src="images/10000000000001B600000146978AB819.png" width="438" height="326" style="width:11.589cm;height:8.625cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B600000146978AB819.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>easyphp.exe
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">plik wykonywalny aplikacji</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>apache
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">struktura katalogów serwera Apache</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>mysql
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">struktura katalogów bazy danych MySQL SGBD</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>phpmyadmin
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">struktura katalogów aplikacji phpMyAdmin</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>php
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">struktura katalogów php</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>www
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">katalog główny drzewa stron internetowych dostarczanych przez serwer Apache EasyPHP</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>cgi-bin
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">drzewo, w którym można umieszczać skrypty CGI dla serwera Apache</div></td></tr></table>
+
+<p>Główną zaletą EasyPHP jest to, że aplikacja jest dostarczana w stanie wstępnie skonfigurowanym. Dzięki temu Apache, PHP i MySQL są już skonfigurowane do współpracy. Po uruchomieniu <em>EasyPhp</em> za pomocą skrótu w menu programów w prawym dolnym rogu ekranu pojawia się ikona.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015400000048716652DD.png" width="340" height="72" style="display:inline-block; margin:4px;width:8.996cm;height:1.905cm;" class="odt-zoomable" data-zoom-src="images/100000000000015400000048716652DD.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000890000001D341042E0.png" width="137" height="29" style="display:inline-block; margin:4px;width:3.625cm;height:0.767cm;" class="odt-zoomable" data-zoom-src="images/10000000000000890000001D341042E0.png" /></td></tr></table>
+
+<p>To litera „E” z czerwoną kropką powinna migać, jeśli serwer WWW <em>Apache</em> i baza danych <em>MySQL</em> działają prawidłowo. Po kliknięciu na nią prawym przyciskiem myszy pojawiają się opcje menu:</p>
+<p><img src="images/100000000000006E000000A9539191D3.png" width="110" height="169" style="width:2.91cm;height:4.471cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000006E000000A9539191D3.png" /></p>
+<p>Opcja <em>Administration</em> umożliwia wprowadzanie ustawień i przeprowadzanie testów poprawności działania:</p>
+<p><img src="images/10000000000002DF0000016D6CB044FE.png" width="680" height="338" style="width:17.992cm;height:8.931cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002DF0000016D6CB044FE.png" /></p>
+<p><span id="toc67828563" name="toc67828563" class="odt-bookmark-anchor"></span>
+<span id="toc57014794" name="toc57014794" class="odt-bookmark-anchor"></span>
+<span id="toc18463279" name="toc18463279" class="odt-bookmark-anchor"></span>
+<span id="toc14772374" name="toc14772374" class="odt-bookmark-anchor"></span></p>
+<h3 id="1031-konfiguracja-interpretera-php">10.3.1. <span style="color: #4f81bd">Konfiguracja interpretera PHP</span></h3>
+<p>Przycisk <strong>„Informacje o PHP</strong>” powinien umożliwić sprawdzenie prawidłowego działania zestawu Apache-PHP: powinna pojawić się strona informacyjna PHP:</p>
+<p><img src="images/10000000000002DF000001573392C759.png" width="680" height="317" style="width:17.992cm;height:8.387cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002DF000001573392C759.png" /></p>
+<p>Przycisk <strong>„rozszerzenia”</strong> wyświetla listę zainstalowanych rozszerzeń dla PHP. Są to w rzeczywistości biblioteki funkcji.</p>
+<p><img src="images/1000000000000189000000DF999A8FC1.png" width="393" height="223" style="width:10.398cm;height:5.9cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000189000000DF999A8FC1.png" /></p>
+<p>Powyższy ekran pokazuje na przykład, że funkcje niezbędne do korzystania z bazy danych MySQL są rzeczywiście dostępne.</p>
+<p>Przycisk <strong>„Ustawienia”</strong> wyświetla dane administratora bazy danych login/motdepasse.</p>
+<p><img src="images/100000000000012E0000004DC39428BD.png" width="302" height="77" style="width:7.99cm;height:2.037cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012E0000004DC39428BD.png" /></p>
+<p>Korzystanie z bazy danych MySQL wykracza poza zakres tej krótkiej prezentacji, ale jasne jest, że należy ustawić hasło dla administratora bazy danych. </p>
+<p><span id="toc67828564" name="toc67828564" class="odt-bookmark-anchor"></span>
+<span id="toc57014795" name="toc57014795" class="odt-bookmark-anchor"></span>
+<span id="toc18463280" name="toc18463280" class="odt-bookmark-anchor"></span>
+<span id="toc14772375" name="toc14772375" class="odt-bookmark-anchor"></span></p>
+<h3 id="1032-administracja-serwerem-apache">10.3.2. <span style="color: #4f81bd">Administracja serwerem Apache</span></h3>
+<p>Również na stronie administracyjnej EasyPHP link <strong>„wasze aliasy</strong>” pozwala zdefiniować aliasy powiązane z katalogiem. Umożliwia to umieszczenie stron internetowych w innym miejscu niż katalog www w drzewie katalogów easyPhp.</p>
+<p><img src="images/10000000000002D10000010047855AB1.png" width="680" height="242" style="width:17.992cm;height:6.391cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D10000010047855AB1.png" /></p>
+<p>Jeśli na powyższej stronie wprowadzimy następujące informacje:</p>
+<p><img src="images/10000000000001F70000005F1EE8B944.png" width="503" height="95" style="width:13.309cm;height:2.514cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F70000005F1EE8B944.png" /></p>
+<p>i użyjemy przycisku <em>valider</em>, do pliku <em>&lt;easyphp&gt;\apache\conf\httpd.conf</em> zostaną dodane następujące wiersze:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>    <span class="n">Alias</span> <span class="o">/</span><span class="n">st</span><span class="o">/</span> <span class="s2">&quot;e:/data/serge/web/&quot;</span>
+<a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>
+<a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>    <span class="o">&lt;</span><span class="n">Directory</span> <span class="s2">&quot;e:/data/serge/web&quot;</span><span class="o">&gt;</span>
+<a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>        <span class="n">Options</span> <span class="n">FollowSymLinks</span> <span class="n">Indexes</span>
+<a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a>        <span class="n">AllowOverride</span> <span class="kc">None</span>
+<a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a>        <span class="n">Order</span> <span class="n">deny</span><span class="p">,</span><span class="n">allow</span>
+<a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a>        <span class="n">allow</span> <span class="kn">from</span><span class="w"> </span><span class="mf">127.0.0.1</span>
+<a id="__codelineno-21-8" name="__codelineno-21-8" href="#__codelineno-21-8"></a>        <span class="n">deny</span> <span class="kn">from</span><span class="w"> </span><span class="nn">all</span>
+<a id="__codelineno-21-9" name="__codelineno-21-9" href="#__codelineno-21-9"></a>    <span class="o">&lt;/</span><span class="n">Directory</span><span class="o">&gt;</span>
+</code></pre></div>
+<p><em>&lt;easyphp&gt;</em> oznacza katalog instalacyjny pliku EasyPHP. <em>httpd.conf</em> to plik konfiguracyjny serwera Apache. Można więc osiągnąć ten sam efekt, edytując bezpośrednio ten plik. Zmiany w pliku <em>httpd.conf</em> są zazwyczaj natychmiast uwzględniane przez serwer Apache. Jeśli tak się nie stanie, należy go zatrzymać, a następnie uruchomić ponownie, zawsze za pomocą ikony easyphp: </p>
+<p><img src="images/100000000000006E000000A9539191D3.png" width="110" height="169" style="width:2.91cm;height:4.471cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000006E000000A9539191D3.png" /></p>
+<p>Aby zakończyć nasz przykład, możemy teraz umieścić strony internetowe w drzewie katalogów <em>e:\data\serge\web</em>: </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>dos&gt;dir e:\data\serge\web\html\balises.htm
+<a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>
+<a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a>14/07/2002  17:02                3 767 balises.htm
+</code></pre></div>
+<p>i wyświetlić tę stronę, używając aliasu <strong>st</strong>:</p>
+<p><img src="images/100000000000018800000127CABE7D97.png" width="392" height="295" style="width:10.372cm;height:7.805cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018800000127CABE7D97.png" /></p>
+<p>W tym przykładzie serwer Apache został skonfigurowany do pracy na porcie 81. Jego domyślnym portem jest 80. Jest to określone w następującym wierszu pliku <em>httpd.conf</em>, który już wcześniej omówiliśmy:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>Port 81
+</code></pre></div>
+<p><span id="toc67828565" name="toc67828565" class="odt-bookmark-anchor"></span>
+<span id="toc57014796" name="toc57014796" class="odt-bookmark-anchor"></span>
+<span id="toc18463281" name="toc18463281" class="odt-bookmark-anchor"></span>
+<span id="toc14772376" name="toc14772376" class="odt-bookmark-anchor"></span></p>
+<h3 id="1033-plik-konfiguracyjny-serwera-apache-o-nazwie-htpdconf-htpdconf">10.3.3. <span style="color: #4f81bd">Plik konfiguracyjny serwera Apache o nazwie [htpd.conf] htpd.conf</span></h3>
+<p>Jeśli chcemy nieco precyzyjniej skonfigurować serwer Apache, musimy „ręcznie” zmodyfikować jego plik konfiguracyjny <em>httpd.conf,</em> znajdujący się w folderze <em>&lt;easyphp&gt;\apache\conf</em>:</p>
+<p><img src="images/100000000000014E000000E6ACD5247E.png" width="334" height="230" style="width:8.837cm;height:6.085cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014E000000E6ACD5247E.png" /></p>
+<p>Oto kilka ważnych informacji dotyczących tego pliku konfiguracyjnego:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">ligne(s)</span><span style="font-weight:bold"></span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>rola</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>ServerRoot &quot;D:/Program Files/Apache Group/Apache&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">wskazuje folder, w którym znajduje się drzewo katalogów Apache</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>Port 80
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">określa, na którym porcie będzie działał serwer WWW. Zazwyczaj jest to port 80. Zmieniając tę linię, można skonfigurować serwer WWW tak, aby działał na innym porcie</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>ServerAdmin root@istia.univ-angers.fr
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">adres e-mail administratora serwera Apache</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>ServerName stahe.istia.uang
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">nazwa komputera, na którym „działa” serwer Apache</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>ServerRoot &quot;E:/Program Files/EasyPHP/apache&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">katalog instalacyjny serwera Apache. Gdy w pliku konfiguracyjnym pojawiają się nazwy plików względne, są one względne względem tego katalogu.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>DocumentRoot &quot;E:/Program Files/EasyPHP/www&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">katalog główny drzewa stron internetowych udostępnianych przez serwer. W tym przypadku adres URL<i> http://machine/rep1/fic1.html </i>będzie odpowiadał plikowi <i>E:\Program Files\EasyPHP\www\rep1\fic1.html</i></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>&lt;Directory &quot;E:/Program Files/EasyPHP/www&quot;&gt;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ustala właściwości poprzedniego folderu</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>ErrorLog logs/error.log
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">folder logów, a więc w rzeczywistości <i>&lt;ServerRoot&gt;\logs\error.log</i>: <i>E:\Program Files\EasyPHP\apache\logs\error.log</i>. Jest to plik, który należy sprawdzić, jeśli zauważysz, że serwer Apache nie działa.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>    ScriptAlias /cgi-bin/ &quot;E:/Program Files/EasyPHP/cgi-bin/&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><i>E:\Program Files\EasyPHP\cgi-bin </i>będzie katalogiem głównym drzewa katalogów, w którym można umieszczać skrypty CGI. Zatem adres URL skryptu CGI będzie wyglądał następująco: URL<i> http://machine/cgi-bin/rep1/script1.pl E:\Program Files\EasyPHP\cgi-bin\rep1\script1.pl</i>.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>&lt;Directory &quot;E:/Program Files/EasyPHP/cgi-bin/&quot;&gt;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ustala właściwości powyższego folderu</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>LoadModule php4_module &quot;E:/Program Files/EasyPHP/php/php4apache.dll&quot;
+<a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a>AddModule mod_php4.c
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">wiersze ładujące moduły umożliwiające Apache&#x27;owi współpracę z PHP4.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>    AddType application/x-httpd-php .phtml .pwml .php3 .php4 .php .php2 .inc
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">określa rozszerzenia plików, które mają być traktowane jako pliki do przetworzenia przez PHP</div></td></tr></table>
+
+<p><span id="toc67828566" name="toc67828566" class="odt-bookmark-anchor"></span>
+<span id="toc57014797" name="toc57014797" class="odt-bookmark-anchor"></span>
+<span id="toc18463282" name="toc18463282" class="odt-bookmark-anchor"></span>
+<span id="toc14772377" name="toc14772377" class="odt-bookmark-anchor"></span></p>
+<h3 id="1034-zarzadzanie-mysql-za-pomoca-phpmyadmin">10.3.4. <span style="color: #4f81bd">Zarządzanie MySQL za pomocą PhpMyAdmin</span></h3>
+<p>Na stronie administracyjnej EasyPhp należy kliknąć przycisk <strong>PhpMyAdmin</strong>: </p>
+<p><img src="images/100000000000032D0000015989006742.png" width="680" height="289" style="width:17.979cm;height:7.634cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000032D0000015989006742.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Lista rozwijana pod pozycją <i>Accueil </i>pozwala wyświetlić aktualne bazy danych.</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000008A000000A9290338B1.png" width="138" height="169" style="display:inline-block; margin:4px;width:3.651cm;height:4.471cm;" class="odt-zoomable" data-zoom-src="images/100000000000008A000000A9290338B1.png" /></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Liczba w nawiasie oznacza liczbę tabel. Po wybraniu bazy wyświetlane są zawarte w niej tabele:</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000086000000EC977ACD13.png" width="134" height="236" style="display:inline-block; margin:4px;width:3.545cm;height:6.244cm;" class="odt-zoomable" data-zoom-src="images/1000000000000086000000EC977ACD13.png" /></td></tr></table>
+
+<p>Strona internetowa oferuje szereg operacji na bazie danych:</p>
+<p><img src="images/10000000000002B50000010B3AC00C67.png" width="680" height="262" style="width:17.992cm;height:6.932cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002B50000010B3AC00C67.png" /></p>
+<p>Po kliknięciu linku <em>Afficher</em> z <em>user</em>:</p>
+<p><img src="images/100000000000021A0000011EC1D790F4.png" width="538" height="286" style="width:14.235cm;height:7.567cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021A0000011EC1D790F4.png" /></p>
+<p>Jest tu tylko jeden użytkownik: root, który jest administratorem MySQL. Klikając link <em>Modifier</em>, można by zmienić jego hasło, które obecnie jest puste, co nie jest zalecane w przypadku administratora. Nie będziemy się więcej rozpisywać na temat <em>PhpMyAdmin</em>, które jest bogatym oprogramowaniem i zasługiwałoby na omówienie na kilku stronach.</p>
+<p><span id="toc67828567" name="toc67828567" class="odt-bookmark-anchor"></span>
+<span id="toc57014798" name="toc57014798" class="odt-bookmark-anchor"></span>
+<span id="toc18463283" name="toc18463283" class="odt-bookmark-anchor"></span>
+<span id="toc14772378" name="toc14772378" class="odt-bookmark-anchor"></span></p>
+<h2 id="104-php">10.4. <span style="color: #4f81bd">PHP</span></h2>
+<p>Widzieliśmy już, jak uzyskać PHP za pomocą aplikacji EasyPhp. Aby uzyskać PHP bezpośrednio, należy wejść na stronę <strong>http://www.php.net.</strong> PHP nie jest przeznaczony wyłącznie do użytku w sieci WWW. Można go wykorzystać jako język skryptowy w systemie Windows. Utwórz poniższy skrypt i zapisz go pod nazwą <em>date.php</em>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>&lt;?
+<a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a>   // skrypt PHP wyświetlający godzinę
+<a id="__codelineno-36-3" name="__codelineno-36-3" href="#__codelineno-36-3"></a>  $maintenant=date(&quot;j/m/y, H:i:s&quot;,time());
+<a id="__codelineno-36-4" name="__codelineno-36-4" href="#__codelineno-36-4"></a>  echo &quot;Nous sommes le $maintenant&quot;;
+<a id="__codelineno-36-5" name="__codelineno-36-5" href="#__codelineno-36-5"></a>?&gt;
+</code></pre></div>
+<p>W oknie DOS przejdź do katalogu [date.php] i uruchom go<strong>:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>dos&gt;&quot;e:\program files\easyphp\php\php.exe&quot; date.php
+<a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a>X-Powered-By: PHP/4.2.0
+<a id="__codelineno-37-3" name="__codelineno-37-3" href="#__codelineno-37-3"></a>Content-type: text/html
+<a id="__codelineno-37-4" name="__codelineno-37-4" href="#__codelineno-37-4"></a>
+<a id="__codelineno-37-5" name="__codelineno-37-5" href="#__codelineno-37-5"></a>Nous sommes le 18/07/02, 09:31:01
+</code></pre></div>
+<p><span id="toc67828568" name="toc67828568" class="odt-bookmark-anchor"></span>
+<span id="toc57014799" name="toc57014799" class="odt-bookmark-anchor"></span>
+<span id="toc18463284" name="toc18463284" class="odt-bookmark-anchor"></span>
+<span id="toc14772379" name="toc14772379" class="odt-bookmark-anchor"></span></p>
+<h2 id="105-perl">10.5. <span style="color: #4f81bd">PERL</span></h2>
+<p>Najlepiej, aby przeglądarka Internet Explorer była już zainstalowana. Jeśli jest zainstalowana, Active Perl skonfiguruje ją tak, aby akceptowała skrypty PERL na stronach HTML; skrypty te będą wykonywane przez sam program IE po stronie klienta. Strona internetowa Active Perl znajduje się pod adresem URL <strong>http://www.activestate.comA</strong>. Po zakończeniu instalacji PERL zostanie zainstalowany w katalogu, który nazwiemy <strong>&lt;perl&gt;</strong>. Zawiera on następującą strukturę katalogów:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>DEISL1   ISU        32 403  23/06/00  17:16 DeIsL1.isu
+<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a>BIN            &lt;REP&gt;        23/06/00  17:15 bin
+<a id="__codelineno-38-3" name="__codelineno-38-3" href="#__codelineno-38-3"></a>LIB            &lt;REP&gt;        23/06/00  17:15 lib
+<a id="__codelineno-38-4" name="__codelineno-38-4" href="#__codelineno-38-4"></a>HTML           &lt;REP&gt;        23/06/00  17:15 html
+<a id="__codelineno-38-5" name="__codelineno-38-5" href="#__codelineno-38-5"></a>EG             &lt;REP&gt;        23/06/00  17:15 eg
+<a id="__codelineno-38-6" name="__codelineno-38-6" href="#__codelineno-38-6"></a>SITE           &lt;REP&gt;        23/06/00  17:15 site
+<a id="__codelineno-38-7" name="__codelineno-38-7" href="#__codelineno-38-7"></a>HTMLHELP       &lt;REP&gt;        28/06/00  18:37 htmlhelp
+</code></pre></div>
+<p>Plik wykonywalny <em>perl.exe</em> znajduje się w katalogu <strong>&lt;perl&gt;\bin</strong>. Perl to język skryptowy działający w systemach Windows i Unix. Jest on również wykorzystywany w programowaniu WEB. Napiszmy pierwszy skrypt:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a><span class="err">#</span><span class="w"> </span><span class="nx">skrypt</span><span class="w"> </span><span class="nx">PERL</span><span class="w"> </span><span class="nx">wyświetlający</span><span class="w"> </span><span class="nx">godzinę</span>
+<a id="__codelineno-39-2" name="__codelineno-39-2" href="#__codelineno-39-2"></a>
+<a id="__codelineno-39-3" name="__codelineno-39-3" href="#__codelineno-39-3"></a><span class="err">#</span><span class="w"> </span><span class="nx">moduły</span>
+<a id="__codelineno-39-4" name="__codelineno-39-4" href="#__codelineno-39-4"></a><span class="nx">use</span><span class="w"> </span><span class="nx">strict</span><span class="p">;</span>
+<a id="__codelineno-39-5" name="__codelineno-39-5" href="#__codelineno-39-5"></a>
+<a id="__codelineno-39-6" name="__codelineno-39-6" href="#__codelineno-39-6"></a><span class="err">#</span><span class="w"> </span><span class="nx">program</span>
+<a id="__codelineno-39-7" name="__codelineno-39-7" href="#__codelineno-39-7"></a><span class="nx">my</span><span class="w"> </span><span class="p">(</span><span class="nx">$secondes</span><span class="p">,</span><span class="nx">$minutes</span><span class="p">,</span><span class="nx">$heure</span><span class="p">)</span><span class="o">=</span><span class="nx">localtime</span><span class="p">(</span><span class="nx">time</span><span class="p">);</span>
+<a id="__codelineno-39-8" name="__codelineno-39-8" href="#__codelineno-39-8"></a><span class="nx">print</span><span class="w"> </span><span class="s2">&quot;Il est $heure:$minutes:$secondes\n&quot;</span><span class="p">;</span>
+</code></pre></div>
+<p>Zapisz ten skrypt w pliku <em>o nazwie heure.pl</em>. Otwórz okno DOS, przejdź do katalogu zawierającego powyższy skrypt i uruchom go:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a>dos&gt;e:\perl\bin\perl.exe heure.pl
+<a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a>Il est 9:34:21
+</code></pre></div>
+<p><span id="toc67828569" name="toc67828569" class="odt-bookmark-anchor"></span>
+<span id="toc57014800" name="toc57014800" class="odt-bookmark-anchor"></span>
+<span id="toc18463285" name="toc18463285" class="odt-bookmark-anchor"></span>
+<span id="toc14772380" name="toc14772380" class="odt-bookmark-anchor"></span></p>
+<h2 id="106-vbscript-javascript-perlscript">10.6. <span style="color: #4f81bd">Vbscript, Javascript, Perlscript</span></h2>
+<p>Języki te są językami skryptowymi dla systemu Windows. Mogą one działać w różnych środowiskach, takich jak</p>
+<ul>
+  <li><i>Windows Scripting Host</i>, umożliwiających bezpośrednie wykorzystanie w systemie Windows, w szczególności do pisania skryptów do zarządzania systemem
+  </li>
+  <li><i>Internet Explorer</i>. Jest on wówczas wykorzystywany w ramach stron HTML, którym zapewnia pewną interaktywność niemożliwą do osiągnięcia przy użyciu samego języka HTML.
+  </li>
+  <li><i>Internet Information Server </i>(IIS) – serwer WWW firmy Microsoft w systemie NT/2000 oraz jego odpowiednik <i>Personal Web Server </i>(PWS) w systemie Win9x. W tym przypadku do programowania po stronie serwera internetowego wykorzystuje się VBScript – technologię nazwaną przez firmę Microsoft ASP (<i>Active Server Pages</i>).
+  </li>
+</ul>
+
+<p>Plik instalacyjny można pobrać z serwisu URL: <em>http://msdn.microsoft.com/scripting</em>, a następnie należy postępować zgodnie z linkami dotyczącymi <em>Windows Script</em>. Instalowane są:</p>
+<ul>
+  <li>kontener <i>Windows Scripting Host</i>, umożliwiający korzystanie z różnych języków skryptowych, takich jak VBScript i JavaScript, a także innych, np. PerlScript, który jest dostarczany wraz z Active Perl.
+  </li>
+  <li>interpreter VBscript
+  </li>
+  <li>interpreter JavaScript
+  </li>
+</ul>
+
+<p>Przedstawmy kilka szybkich testów. Stwórzmy następujący program <em>vbscript</em>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a><span class="c1">&#39; klasa</span>
+<a id="__codelineno-41-2" name="__codelineno-41-2" href="#__codelineno-41-2"></a><span class="kd">class</span><span class="w"> </span><span class="nc">personne</span>
+<a id="__codelineno-41-3" name="__codelineno-41-3" href="#__codelineno-41-3"></a><span class="w">  </span><span class="kd">Dim</span><span class="w"> </span><span class="nv">nom</span>
+<a id="__codelineno-41-4" name="__codelineno-41-4" href="#__codelineno-41-4"></a><span class="w">  </span><span class="kd">Dim</span><span class="w"> </span><span class="nv">age</span>
+<a id="__codelineno-41-5" name="__codelineno-41-5" href="#__codelineno-41-5"></a><span class="k">End</span><span class="w"> </span><span class="k">class</span>
+<a id="__codelineno-41-6" name="__codelineno-41-6" href="#__codelineno-41-6"></a>
+<a id="__codelineno-41-7" name="__codelineno-41-7" href="#__codelineno-41-7"></a><span class="c1">&#39; tworzenie obiektu osoby</span>
+<a id="__codelineno-41-8" name="__codelineno-41-8" href="#__codelineno-41-8"></a><span class="k">Set</span><span class="w"> </span><span class="n">p1</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">personne</span>
+<a id="__codelineno-41-9" name="__codelineno-41-9" href="#__codelineno-41-9"></a><span class="k">With</span><span class="w"> </span><span class="n">p1</span>
+<a id="__codelineno-41-10" name="__codelineno-41-10" href="#__codelineno-41-10"></a><span class="w">  </span><span class="p">.</span><span class="n">nom</span><span class="o">=</span><span class="s2">&quot;dupont&quot;</span>
+<a id="__codelineno-41-11" name="__codelineno-41-11" href="#__codelineno-41-11"></a><span class="w">  </span><span class="p">.</span><span class="n">age</span><span class="o">=</span><span class="mi">18</span>
+<a id="__codelineno-41-12" name="__codelineno-41-12" href="#__codelineno-41-12"></a><span class="k">End</span><span class="w"> </span><span class="k">With</span>
+<a id="__codelineno-41-13" name="__codelineno-41-13" href="#__codelineno-41-13"></a>
+<a id="__codelineno-41-14" name="__codelineno-41-14" href="#__codelineno-41-14"></a><span class="c1">&#39; wyświetlanie właściwości osoby p1</span>
+<a id="__codelineno-41-15" name="__codelineno-41-15" href="#__codelineno-41-15"></a><span class="k">With</span><span class="w"> </span><span class="n">p1</span>
+<a id="__codelineno-41-16" name="__codelineno-41-16" href="#__codelineno-41-16"></a><span class="w">  </span><span class="n">wscript</span><span class="p">.</span><span class="n">echo</span><span class="w"> </span><span class="s2">&quot;nom=&quot;</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="p">.</span><span class="n">nom</span>
+<a id="__codelineno-41-17" name="__codelineno-41-17" href="#__codelineno-41-17"></a><span class="w">  </span><span class="n">wscript</span><span class="p">.</span><span class="n">echo</span><span class="w"> </span><span class="s2">&quot;age=&quot;</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="p">.</span><span class="n">age</span>
+<a id="__codelineno-41-18" name="__codelineno-41-18" href="#__codelineno-41-18"></a><span class="k">End</span><span class="w"> </span><span class="k">With</span>
+</code></pre></div>
+<p>Ten program wykorzystuje obiekty. Nazwijmy go <em>objets.vbs</em> (rozszerzenie vbs oznacza plik vbscript). Przejdźmy do katalogu, w którym się znajduje, i uruchommy go:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a>dos&gt;cscript objets.vbs
+<a id="__codelineno-42-2" name="__codelineno-42-2" href="#__codelineno-42-2"></a>Microsoft (R) Windows Script Host Version 5.6
+<a id="__codelineno-42-3" name="__codelineno-42-3" href="#__codelineno-42-3"></a>Copyright (C) Microsoft Corporation 1996-2001. All rights reserved.
+<a id="__codelineno-42-4" name="__codelineno-42-4" href="#__codelineno-42-4"></a>
+<a id="__codelineno-42-5" name="__codelineno-42-5" href="#__codelineno-42-5"></a>nom=dupont
+<a id="__codelineno-42-6" name="__codelineno-42-6" href="#__codelineno-42-6"></a>age=18
+</code></pre></div>
+<p>Teraz stwórzmy następujący program w języku JavaScript, który wykorzystuje tablice:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a>// tablica w wariancie
+<a id="__codelineno-43-2" name="__codelineno-43-2" href="#__codelineno-43-2"></a>// pusta tablica
+<a id="__codelineno-43-3" name="__codelineno-43-3" href="#__codelineno-43-3"></a>tableau=new Array();
+<a id="__codelineno-43-4" name="__codelineno-43-4" href="#__codelineno-43-4"></a>affiche(tableau);
+<a id="__codelineno-43-5" name="__codelineno-43-5" href="#__codelineno-43-5"></a>// tablica powiększa się dynamicznie
+<a id="__codelineno-43-6" name="__codelineno-43-6" href="#__codelineno-43-6"></a>for(i=0;i<span class="p">&lt;</span><span class="nt">3</span><span class="err">;</span><span class="na">i</span><span class="err">++){</span>
+<a id="__codelineno-43-7" name="__codelineno-43-7" href="#__codelineno-43-7"></a>  <span class="na">tableau</span><span class="err">.</span><span class="na">push</span><span class="err">(</span><span class="na">i</span><span class="err">*</span><span class="na">10</span><span class="err">);</span>
+<a id="__codelineno-43-8" name="__codelineno-43-8" href="#__codelineno-43-8"></a><span class="err">}</span>
+<a id="__codelineno-43-9" name="__codelineno-43-9" href="#__codelineno-43-9"></a><span class="err">//</span> <span class="na">wyświetlanie</span> <span class="na">tablicy</span>
+<a id="__codelineno-43-10" name="__codelineno-43-10" href="#__codelineno-43-10"></a><span class="na">affiche</span><span class="err">(</span><span class="na">tableau</span><span class="err">);</span>
+<a id="__codelineno-43-11" name="__codelineno-43-11" href="#__codelineno-43-11"></a><span class="err">//</span> <span class="na">jeszcze</span>
+<a id="__codelineno-43-12" name="__codelineno-43-12" href="#__codelineno-43-12"></a><span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">3;i&lt;6;i++){</span>
+<a id="__codelineno-43-13" name="__codelineno-43-13" href="#__codelineno-43-13"></a>  <span class="na">tableau</span><span class="err">.</span><span class="na">push</span><span class="err">(</span><span class="na">i</span><span class="err">*</span><span class="na">10</span><span class="err">);</span>
+<a id="__codelineno-43-14" name="__codelineno-43-14" href="#__codelineno-43-14"></a><span class="err">}</span>
+<a id="__codelineno-43-15" name="__codelineno-43-15" href="#__codelineno-43-15"></a><span class="na">affiche</span><span class="err">(</span><span class="na">tableau</span><span class="err">);</span>
+<a id="__codelineno-43-16" name="__codelineno-43-16" href="#__codelineno-43-16"></a>
+<a id="__codelineno-43-17" name="__codelineno-43-17" href="#__codelineno-43-17"></a><span class="err">//</span> <span class="na">tabele</span> <span class="na">wielowymiarowe</span>
+<a id="__codelineno-43-18" name="__codelineno-43-18" href="#__codelineno-43-18"></a><span class="na">WScript</span><span class="err">.</span><span class="na">echo</span><span class="err">(&quot;</span><span class="na">-----------------------------</span><span class="err">&quot;);</span>
+<a id="__codelineno-43-19" name="__codelineno-43-19" href="#__codelineno-43-19"></a>
+<a id="__codelineno-43-20" name="__codelineno-43-20" href="#__codelineno-43-20"></a><span class="na">tableau2</span><span class="o">=</span><span class="s">new</span> <span class="na">Array</span><span class="err">();</span>
+<a id="__codelineno-43-21" name="__codelineno-43-21" href="#__codelineno-43-21"></a><span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">0;i&lt;3;i++){</span>
+<a id="__codelineno-43-22" name="__codelineno-43-22" href="#__codelineno-43-22"></a>  <span class="na">tableau2</span><span class="err">.</span><span class="na">push</span><span class="err">(</span><span class="na">new</span> <span class="na">Array</span><span class="err">());</span>
+<a id="__codelineno-43-23" name="__codelineno-43-23" href="#__codelineno-43-23"></a>  <span class="na">for</span><span class="err">(</span><span class="na">j</span><span class="o">=</span><span class="s">0;j&lt;4;j++){</span>
+<a id="__codelineno-43-24" name="__codelineno-43-24" href="#__codelineno-43-24"></a>    <span class="na">tableau2</span><span class="err">[</span><span class="na">i</span><span class="err">].</span><span class="na">push</span><span class="err">(</span><span class="na">i</span><span class="err">*</span><span class="na">10</span><span class="err">+</span><span class="na">j</span><span class="err">);</span>
+<a id="__codelineno-43-25" name="__codelineno-43-25" href="#__codelineno-43-25"></a>  <span class="err">}//</span><span class="na">for</span> <span class="na">j</span>
+<a id="__codelineno-43-26" name="__codelineno-43-26" href="#__codelineno-43-26"></a><span class="err">}//</span> <span class="na">for</span> <span class="na">i</span>
+<a id="__codelineno-43-27" name="__codelineno-43-27" href="#__codelineno-43-27"></a><span class="na">affiche2</span><span class="err">(</span><span class="na">tableau2</span><span class="err">);</span>
+<a id="__codelineno-43-28" name="__codelineno-43-28" href="#__codelineno-43-28"></a>
+<a id="__codelineno-43-29" name="__codelineno-43-29" href="#__codelineno-43-29"></a><span class="err">//</span> <span class="na">koniec</span>
+<a id="__codelineno-43-30" name="__codelineno-43-30" href="#__codelineno-43-30"></a><span class="na">WScript</span><span class="err">.</span><span class="na">quit</span><span class="err">(</span><span class="na">0</span><span class="err">);</span>
+<a id="__codelineno-43-31" name="__codelineno-43-31" href="#__codelineno-43-31"></a>
+<a id="__codelineno-43-32" name="__codelineno-43-32" href="#__codelineno-43-32"></a><span class="err">//</span> <span class="na">---------------------------------------------------------</span>
+<a id="__codelineno-43-33" name="__codelineno-43-33" href="#__codelineno-43-33"></a><span class="na">function</span> <span class="na">affiche</span><span class="err">(</span><span class="na">tableau</span><span class="err">){</span>
+<a id="__codelineno-43-34" name="__codelineno-43-34" href="#__codelineno-43-34"></a>  <span class="err">//</span> <span class="na">wyświetlanie</span> <span class="na">tabeli</span>
+<a id="__codelineno-43-35" name="__codelineno-43-35" href="#__codelineno-43-35"></a>  <span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">0;i&lt;tableau.length;i++){</span>
+<a id="__codelineno-43-36" name="__codelineno-43-36" href="#__codelineno-43-36"></a>    <span class="na">WScript</span><span class="err">.</span><span class="na">echo</span><span class="err">(&quot;</span><span class="na">tableau</span><span class="err">[&quot;</span> <span class="err">+</span> <span class="na">i</span> <span class="err">+</span> <span class="err">&quot;]=&quot;</span> <span class="err">+</span> <span class="na">tableau</span><span class="err">[</span><span class="na">i</span><span class="err">]);</span>
+<a id="__codelineno-43-37" name="__codelineno-43-37" href="#__codelineno-43-37"></a>  <span class="err">}//</span><span class="na">dla</span>
+<a id="__codelineno-43-38" name="__codelineno-43-38" href="#__codelineno-43-38"></a><span class="err">}//</span><span class="na">funkcja</span>
+<a id="__codelineno-43-39" name="__codelineno-43-39" href="#__codelineno-43-39"></a>
+<a id="__codelineno-43-40" name="__codelineno-43-40" href="#__codelineno-43-40"></a><span class="err">//</span> <span class="na">---------------------------------------------------------</span>
+<a id="__codelineno-43-41" name="__codelineno-43-41" href="#__codelineno-43-41"></a><span class="na">function</span> <span class="na">affiche2</span><span class="err">(</span><span class="na">tableau</span><span class="err">){</span>
+<a id="__codelineno-43-42" name="__codelineno-43-42" href="#__codelineno-43-42"></a>  <span class="err">//</span> <span class="na">wyświetlanie</span> <span class="na">tabeli</span>
+<a id="__codelineno-43-43" name="__codelineno-43-43" href="#__codelineno-43-43"></a>  <span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">0;i&lt;tableau.length;i++){</span>
+<a id="__codelineno-43-44" name="__codelineno-43-44" href="#__codelineno-43-44"></a>    <span class="na">for</span><span class="err">(</span><span class="na">j</span><span class="o">=</span><span class="s">0;j&lt;tableau[i].length;j++){</span>
+<a id="__codelineno-43-45" name="__codelineno-43-45" href="#__codelineno-43-45"></a>      <span class="na">WScript</span><span class="err">.</span><span class="na">echo</span><span class="err">(&quot;</span><span class="na">tableau</span><span class="err">[&quot;</span> <span class="err">+</span> <span class="na">i</span> <span class="err">+</span> <span class="err">&quot;,&quot;</span> <span class="err">+</span> <span class="na">j</span> <span class="err">+</span> <span class="err">&quot;]=&quot;</span> <span class="err">+</span> <span class="na">tableau</span><span class="err">[</span><span class="na">i</span><span class="err">][</span><span class="na">j</span><span class="err">]);</span>
+<a id="__codelineno-43-46" name="__codelineno-43-46" href="#__codelineno-43-46"></a>    <span class="err">}//</span> <span class="na">for</span> <span class="na">j</span>
+<a id="__codelineno-43-47" name="__codelineno-43-47" href="#__codelineno-43-47"></a>  <span class="err">}//</span><span class="na">pętla</span> <span class="na">for</span> <span class="na">i</span>
+<a id="__codelineno-43-48" name="__codelineno-43-48" href="#__codelineno-43-48"></a><span class="err">}//</span><span class="na">funkcja</span>
+</code></pre></div>
+<p>Ten program wykorzystuje tablice. Nazwijmy go <em>tableaux.js</em> (rozszerzenie „js” oznacza plik JavaScript). Przejdźmy do katalogu, w którym się znajduje, i uruchommy go:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>dos&gt;cscript tableaux.js
+<a id="__codelineno-44-2" name="__codelineno-44-2" href="#__codelineno-44-2"></a>Microsoft (R) Windows Script Host Version 5.6
+<a id="__codelineno-44-3" name="__codelineno-44-3" href="#__codelineno-44-3"></a>Copyright (C) Microsoft Corporation 1996-2001. Tous droits réservés.
+<a id="__codelineno-44-4" name="__codelineno-44-4" href="#__codelineno-44-4"></a>
+<a id="__codelineno-44-5" name="__codelineno-44-5" href="#__codelineno-44-5"></a>tableau[0]=0
+<a id="__codelineno-44-6" name="__codelineno-44-6" href="#__codelineno-44-6"></a>tableau[1]=10
+<a id="__codelineno-44-7" name="__codelineno-44-7" href="#__codelineno-44-7"></a>tableau[2]=20
+<a id="__codelineno-44-8" name="__codelineno-44-8" href="#__codelineno-44-8"></a>tableau[0]=0
+<a id="__codelineno-44-9" name="__codelineno-44-9" href="#__codelineno-44-9"></a>tableau[1]=10
+<a id="__codelineno-44-10" name="__codelineno-44-10" href="#__codelineno-44-10"></a>tableau[2]=20
+<a id="__codelineno-44-11" name="__codelineno-44-11" href="#__codelineno-44-11"></a>tableau[3]=30
+<a id="__codelineno-44-12" name="__codelineno-44-12" href="#__codelineno-44-12"></a>tableau[4]=40
+<a id="__codelineno-44-13" name="__codelineno-44-13" href="#__codelineno-44-13"></a>tableau[5]=50
+<a id="__codelineno-44-14" name="__codelineno-44-14" href="#__codelineno-44-14"></a>-----------------------------
+<a id="__codelineno-44-15" name="__codelineno-44-15" href="#__codelineno-44-15"></a>tableau[0,0]=0
+<a id="__codelineno-44-16" name="__codelineno-44-16" href="#__codelineno-44-16"></a>tableau[0,1]=1
+<a id="__codelineno-44-17" name="__codelineno-44-17" href="#__codelineno-44-17"></a>tableau[0,2]=2
+<a id="__codelineno-44-18" name="__codelineno-44-18" href="#__codelineno-44-18"></a>tableau[0,3]=3
+<a id="__codelineno-44-19" name="__codelineno-44-19" href="#__codelineno-44-19"></a>tableau[1,0]=10
+<a id="__codelineno-44-20" name="__codelineno-44-20" href="#__codelineno-44-20"></a>tableau[1,1]=11
+<a id="__codelineno-44-21" name="__codelineno-44-21" href="#__codelineno-44-21"></a>tableau[1,2]=12
+<a id="__codelineno-44-22" name="__codelineno-44-22" href="#__codelineno-44-22"></a>tableau[1,3]=13
+<a id="__codelineno-44-23" name="__codelineno-44-23" href="#__codelineno-44-23"></a>tableau[2,0]=20
+<a id="__codelineno-44-24" name="__codelineno-44-24" href="#__codelineno-44-24"></a>tableau[2,1]=21
+<a id="__codelineno-44-25" name="__codelineno-44-25" href="#__codelineno-44-25"></a>tableau[2,2]=22
+<a id="__codelineno-44-26" name="__codelineno-44-26" href="#__codelineno-44-26"></a>tableau[2,3]=23
+</code></pre></div>
+<p>Na zakończenie jeszcze jeden przykład w języku Perlscript. Aby uzyskać dostęp do Perlscript, należy zainstalować Active Perl.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a>&lt;job id=&quot;PERL1&quot;&gt;
+<a id="__codelineno-45-2" name="__codelineno-45-2" href="#__codelineno-45-2"></a>  &lt;script language=&quot;PerlScript&quot;&gt;
+<a id="__codelineno-45-3" name="__codelineno-45-3" href="#__codelineno-45-3"></a>       # klasyczny Perl
+<a id="__codelineno-45-4" name="__codelineno-45-4" href="#__codelineno-45-4"></a>    %dico=(&quot;maurice&quot;=&gt;&quot;juliette&quot;,&quot;philippe&quot;=&gt;&quot;marianne&quot;);
+<a id="__codelineno-45-5" name="__codelineno-45-5" href="#__codelineno-45-5"></a>    <span class="ni">@cles</span>= keys %dico;
+<a id="__codelineno-45-6" name="__codelineno-45-6" href="#__codelineno-45-6"></a>    for ($i=0;$i&lt;=$#klucze;$i++){
+<a id="__codelineno-45-7" name="__codelineno-45-7" href="#__codelineno-45-7"></a>        $cle=$cles[$i];
+<a id="__codelineno-45-8" name="__codelineno-45-8" href="#__codelineno-45-8"></a>      $valeur=$dico{$cle};
+<a id="__codelineno-45-9" name="__codelineno-45-9" href="#__codelineno-45-9"></a>        $WScript-&gt;echo (&quot;clé=&quot;.$cle.&quot;, valeur=&quot;.$valeur);
+<a id="__codelineno-45-10" name="__codelineno-45-10" href="#__codelineno-45-10"></a>    }
+<a id="__codelineno-45-11" name="__codelineno-45-11" href="#__codelineno-45-11"></a>     # skryptu Perla wykorzystującego obiekty Windows Script
+<a id="__codelineno-45-12" name="__codelineno-45-12" href="#__codelineno-45-12"></a>    $dico=$WScript-&gt;CreateObject(&quot;Scripting.Dictionary&quot;);
+<a id="__codelineno-45-13" name="__codelineno-45-13" href="#__codelineno-45-13"></a>    $dico-&gt;add(&quot;maurice&quot;,&quot;juliette&quot;);
+<a id="__codelineno-45-14" name="__codelineno-45-14" href="#__codelineno-45-14"></a>    $dico-&gt;add(&quot;philippe&quot;,&quot;marianne&quot;);
+<a id="__codelineno-45-15" name="__codelineno-45-15" href="#__codelineno-45-15"></a>    $WScript-&gt;echo($dico-&gt;item(&quot;maurice&quot;));
+<a id="__codelineno-45-16" name="__codelineno-45-16" href="#__codelineno-45-16"></a>    $WScript-&gt;echo($dico-&gt;item(&quot;philippe&quot;));    
+<a id="__codelineno-45-17" name="__codelineno-45-17" href="#__codelineno-45-17"></a>  &lt;/script&gt;
+<a id="__codelineno-45-18" name="__codelineno-45-18" href="#__codelineno-45-18"></a>&lt;/job&gt;
+</code></pre></div>
+<p>Ten program pokazuje tworzenie i wykorzystanie dwóch słowników: jednego w klasycznym stylu Perla, a drugiego z wykorzystaniem obiektu <em>Scripting Dictionary</em> w Windows Script. Zapiszmy ten kod w pliku <em>dico.wsf</em> (wsf to rozszerzenie plików Windows Script). Przejdźmy do folderu tego programu i uruchommy go:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a>dos&gt;cscript dico.wsf
+<a id="__codelineno-46-2" name="__codelineno-46-2" href="#__codelineno-46-2"></a>Microsoft (R) Windows Script Host Version 5.6
+<a id="__codelineno-46-3" name="__codelineno-46-3" href="#__codelineno-46-3"></a>Copyright (C) Microsoft Corporation 1996-2001. Tous droits réservés.
+<a id="__codelineno-46-4" name="__codelineno-46-4" href="#__codelineno-46-4"></a>
+<a id="__codelineno-46-5" name="__codelineno-46-5" href="#__codelineno-46-5"></a>clé=philippe, valeur=marianne
+<a id="__codelineno-46-6" name="__codelineno-46-6" href="#__codelineno-46-6"></a>clé=maurice, valeur=juliette
+<a id="__codelineno-46-7" name="__codelineno-46-7" href="#__codelineno-46-7"></a>juliette
+<a id="__codelineno-46-8" name="__codelineno-46-8" href="#__codelineno-46-8"></a>marianne
+</code></pre></div>
+<p>Perlscript może korzystać z obiektów kontenera, w którym jest uruchamiany. W tym przypadku były to obiekty kontenera Windows Script. W kontekście programowania internetowego skrypty VBscript, JavaScript, Perlscript mogą być uruchamiane albo w przeglądarce IE, albo na serwerze PWS lub IIS. Jeśli skrypt jest nieco złożony, warto przetestować go poza środowiskiem internetowym, w kontenerze Windows Script, jak pokazano wcześniej. W ten sposób można przetestować jedynie te funkcje skryptu, które nie wykorzystują obiektów charakterystycznych dla przeglądarki lub serwera. Nawet przy tym ograniczeniu opcja ta pozostaje interesująca, ponieważ debugowanie skryptów uruchamianych na serwerach internetowych lub w przeglądarkach jest zazwyczaj dość niewygodne.</p>
+<p><span id="toc67828570" name="toc67828570" class="odt-bookmark-anchor"></span>
+<span id="toc57014801" name="toc57014801" class="odt-bookmark-anchor"></span>
+<span id="toc18463286" name="toc18463286" class="odt-bookmark-anchor"></span>
+<span id="toc14772381" name="toc14772381" class="odt-bookmark-anchor"></span></p>
+<h2 id="107-java">10.7. <span style="color: #4f81bd">JAVA</span></h2>
+<p>Język Java jest dostępny na stronie URL: <strong>http://www.sun.com</strong> i instaluje się w drzewie katalogów o nazwie <strong>&lt;java&gt;,</strong> które zawiera następujące elementy:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a>22/05/2002  05:51       &lt;DIR&gt;          .
+<a id="__codelineno-47-2" name="__codelineno-47-2" href="#__codelineno-47-2"></a>22/05/2002  05:51       &lt;DIR&gt;          ..
+<a id="__codelineno-47-3" name="__codelineno-47-3" href="#__codelineno-47-3"></a>22/05/2002  05:51       &lt;DIR&gt;          bin
+<a id="__codelineno-47-4" name="__codelineno-47-4" href="#__codelineno-47-4"></a>22/05/2002  05:51       &lt;DIR&gt;          jre
+<a id="__codelineno-47-5" name="__codelineno-47-5" href="#__codelineno-47-5"></a>07/02/2002  12:52                8 277 README.txt
+<a id="__codelineno-47-6" name="__codelineno-47-6" href="#__codelineno-47-6"></a>07/02/2002  12:52               13 853 LICENSE
+<a id="__codelineno-47-7" name="__codelineno-47-7" href="#__codelineno-47-7"></a>07/02/2002  12:52                4 516 COPYRIGHT
+<a id="__codelineno-47-8" name="__codelineno-47-8" href="#__codelineno-47-8"></a>07/02/2002  12:52               15 290 readme.html
+<a id="__codelineno-47-9" name="__codelineno-47-9" href="#__codelineno-47-9"></a>22/05/2002  05:51       &lt;DIR&gt;          lib
+<a id="__codelineno-47-10" name="__codelineno-47-10" href="#__codelineno-47-10"></a>22/05/2002  05:51       &lt;DIR&gt;          include
+<a id="__codelineno-47-11" name="__codelineno-47-11" href="#__codelineno-47-11"></a>22/05/2002  05:51       &lt;DIR&gt;          demo
+<a id="__codelineno-47-12" name="__codelineno-47-12" href="#__codelineno-47-12"></a>07/02/2002  12:52           10 377 848 src.zip
+<a id="__codelineno-47-13" name="__codelineno-47-13" href="#__codelineno-47-13"></a>11/02/2002  12:55       &lt;DIR&gt;          docs
+</code></pre></div>
+<p>W <strong>katalogu bin</strong> znajdziemy <strong>plik javac.exe</strong>, czyli kompilator Java, oraz plik <strong>java.exe</strong>, czyli wirtualną maszynę Java. Można przeprowadzić następujące testy:</p>
+<ol>
+  <li>Napisać następujący skrypt:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a><span class="c1">//program w Javie wyświetlający godzinę</span>
+<a id="__codelineno-48-2" name="__codelineno-48-2" href="#__codelineno-48-2"></a>
+<a id="__codelineno-48-3" name="__codelineno-48-3" href="#__codelineno-48-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.io.*</span><span class="p">;</span>
+<a id="__codelineno-48-4" name="__codelineno-48-4" href="#__codelineno-48-4"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.util.*</span><span class="p">;</span>
+<a id="__codelineno-48-5" name="__codelineno-48-5" href="#__codelineno-48-5"></a>
+<a id="__codelineno-48-6" name="__codelineno-48-6" href="#__codelineno-48-6"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">heure</span><span class="p">{</span>
+<a id="__codelineno-48-7" name="__codelineno-48-7" href="#__codelineno-48-7"></a><span class="w">  </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">arg</span><span class="o">[]</span><span class="p">){</span>
+<a id="__codelineno-48-8" name="__codelineno-48-8" href="#__codelineno-48-8"></a><span class="w">     </span><span class="c1">// pobieranie daty i godziny</span>
+<a id="__codelineno-48-9" name="__codelineno-48-9" href="#__codelineno-48-9"></a><span class="w">     </span><span class="n">Date</span><span class="w"> </span><span class="n">maintenant</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">Date</span><span class="p">();</span>
+<a id="__codelineno-48-10" name="__codelineno-48-10" href="#__codelineno-48-10"></a><span class="w">      </span><span class="c1">// wyświetlanie</span>
+<a id="__codelineno-48-11" name="__codelineno-48-11" href="#__codelineno-48-11"></a><span class="w">     </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Il est &quot;</span><span class="o">+</span><span class="n">maintenant</span><span class="p">.</span><span class="na">getHours</span><span class="p">()</span><span class="o">+</span>
+<a id="__codelineno-48-12" name="__codelineno-48-12" href="#__codelineno-48-12"></a><span class="w">        </span><span class="s">&quot;:&quot;</span><span class="o">+</span><span class="n">maintenant</span><span class="p">.</span><span class="na">getMinutes</span><span class="p">()</span><span class="o">+</span><span class="s">&quot;:&quot;</span><span class="o">+</span><span class="n">maintenant</span><span class="p">.</span><span class="na">getSeconds</span><span class="p">());</span>
+<a id="__codelineno-48-13" name="__codelineno-48-13" href="#__codelineno-48-13"></a><span class="w">  </span><span class="p">}</span><span class="c1">//main</span>
+<a id="__codelineno-48-14" name="__codelineno-48-14" href="#__codelineno-48-14"></a><span class="p">}</span><span class="c1">//klasa</span>
+</code></pre></div>
+<ol>
+  <li>Zapisz ten program pod nazwą <i>heure.java</i>. Otwórz okno DOS. Przejdź do katalogu, w którym znajduje się plik <i>heure.java, </i>i skompiluj go:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a>dos&gt;c:\jdk1.3\bin\javac heure.java
+<a id="__codelineno-49-2" name="__codelineno-49-2" href="#__codelineno-49-2"></a>Note: heure.java uses or overrides a deprecated API.
+<a id="__codelineno-49-3" name="__codelineno-49-3" href="#__codelineno-49-3"></a>Note: Recompile with -deprecation for details.
+</code></pre></div>
+<p>W powyższym poleceniu [c:\jdk1.3\bin\javac] należy zastąpić dokładną ścieżką do kompilatora <em>javac.exe</em>. W tym samym katalogu, co <em>plik heure.java</em>, musi znajdować się plik <em>heure.class,</em> który jest programem, który zostanie teraz uruchomiony przez maszynę wirtualną <em>java.exe</em>.</p>
+<ol>
+  <li>Uruchom program:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>dos&gt;c:\jdk1.3\bin\java heure
+<a id="__codelineno-50-2" name="__codelineno-50-2" href="#__codelineno-50-2"></a>Il est 10:44:2
+</code></pre></div>
+<p>W powyższym poleceniu [c:\jdk1.3\bin\java] należy zastąpić dokładną ścieżką do maszyny wirtualnej Java [java.exe]. </p>
+<p><span id="toc67828571" name="toc67828571" class="odt-bookmark-anchor"></span>
+<span id="toc57014802" name="toc57014802" class="odt-bookmark-anchor"></span>
+<span id="toc18463287" name="toc18463287" class="odt-bookmark-anchor"></span>
+<span id="toc14772382" name="toc14772382" class="odt-bookmark-anchor"></span></p>
+<h2 id="108-serwer-apache">10.8. <span style="color: #4f81bd">Serwer Apache</span></h2>
+<p>Widzieliśmy już, że serwer Apache można uzyskać za pomocą aplikacji EasyPhp. Aby pobrać go bezpośrednio, należy przejść na stronę Apache: <strong>http://www.apache.org.</strong> Instalacja tworzy drzewo katalogów, w którym znajdują się wszystkie pliki niezbędne do działania serwera. Nazwijmy ten katalog <strong><em>&lt;apache&gt;</em></strong>. Zawiera on strukturę katalogów podobną do poniższej:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-51-1" name="__codelineno-51-1" href="#__codelineno-51-1"></a>UNINST   ISU       118 805  23/06/00  17:09 Uninst.isu
+<a id="__codelineno-51-2" name="__codelineno-51-2" href="#__codelineno-51-2"></a>HTDOCS         &lt;REP&gt;        23/06/00  17:09 htdocs
+<a id="__codelineno-51-3" name="__codelineno-51-3" href="#__codelineno-51-3"></a>APACHE~1 DLL       299 008  25/02/00  21:11 ApacheCore.dll
+<a id="__codelineno-51-4" name="__codelineno-51-4" href="#__codelineno-51-4"></a>ANNOUN~1             3 000  23/02/00  16:51 Announcement
+<a id="__codelineno-51-5" name="__codelineno-51-5" href="#__codelineno-51-5"></a>ABOUT_~1            13 197  31/03/99  18:42 ABOUT_APACHE
+<a id="__codelineno-51-6" name="__codelineno-51-6" href="#__codelineno-51-6"></a>APACHE   EXE        20 480  25/02/00  21:04 Apache.exe
+<a id="__codelineno-51-7" name="__codelineno-51-7" href="#__codelineno-51-7"></a>KEYS                36 437  20/08/99  11:57 KEYS
+<a id="__codelineno-51-8" name="__codelineno-51-8" href="#__codelineno-51-8"></a>LICENSE              2 907  01/01/99  13:04 LICENSE
+<a id="__codelineno-51-9" name="__codelineno-51-9" href="#__codelineno-51-9"></a>MAKEFI~1 TMP        27 370  11/01/00  13:47 Makefile.tmpl
+<a id="__codelineno-51-10" name="__codelineno-51-10" href="#__codelineno-51-10"></a>README               2 109  01/04/98   6:59 README
+<a id="__codelineno-51-11" name="__codelineno-51-11" href="#__codelineno-51-11"></a>README   NT          3 223  19/03/99   9:55 README.NT
+<a id="__codelineno-51-12" name="__codelineno-51-12" href="#__codelineno-51-12"></a>WARNIN~1 TXT           339  21/09/98  13:09 WARNING-NT.TXT
+<a id="__codelineno-51-13" name="__codelineno-51-13" href="#__codelineno-51-13"></a>BIN            &lt;REP&gt;        23/06/00  17:09 bin
+<a id="__codelineno-51-14" name="__codelineno-51-14" href="#__codelineno-51-14"></a>MODULES        &lt;REP&gt;        23/06/00  17:09 modules
+<a id="__codelineno-51-15" name="__codelineno-51-15" href="#__codelineno-51-15"></a>ICONS          &lt;REP&gt;        23/06/00  17:09 icons
+<a id="__codelineno-51-16" name="__codelineno-51-16" href="#__codelineno-51-16"></a>LOGS           &lt;REP&gt;        23/06/00  17:09 logs
+<a id="__codelineno-51-17" name="__codelineno-51-17" href="#__codelineno-51-17"></a>CONF           &lt;REP&gt;        23/06/00  17:09 conf
+<a id="__codelineno-51-18" name="__codelineno-51-18" href="#__codelineno-51-18"></a>CGI-BIN        &lt;REP&gt;        23/06/00  17:09 cgi-bin
+<a id="__codelineno-51-19" name="__codelineno-51-19" href="#__codelineno-51-19"></a>PROXY          &lt;REP&gt;        23/06/00  17:09 proxy
+<a id="__codelineno-51-20" name="__codelineno-51-20" href="#__codelineno-51-20"></a>INSTALL  LOG         3 779  23/06/00  17:09 install.log
+</code></pre></div>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-52-1" name="__codelineno-52-1" href="#__codelineno-52-1"></a>conf
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">katalog plików konfiguracyjnych serwera Apache</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-53-1" name="__codelineno-53-1" href="#__codelineno-53-1"></a>logs
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">katalog plików logów (monitorowania) serwera Apache</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-54-1" name="__codelineno-54-1" href="#__codelineno-54-1"></a>bin
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pliki wykonywalne serwera Apache</div></td></tr></table>
+
+<p><span id="toc67828572" name="toc67828572" class="odt-bookmark-anchor"></span>
+<span id="toc57014803" name="toc57014803" class="odt-bookmark-anchor"></span>
+<span id="toc18463288" name="toc18463288" class="odt-bookmark-anchor"></span>
+<span id="toc14772383" name="toc14772383" class="odt-bookmark-anchor"></span></p>
+<h3 id="1081-konfiguracja">10.8.1. <span style="color: #4f81bd">Konfiguracja</span></h3>
+<p>W folderze <strong><em>&lt;Apache&gt;\conf</em></strong> znajdują się następujące pliki: <em>httpd.conf, srm.conf, access.conf</em>. W najnowszych wersjach serwera Apache te trzy pliki zostały połączone w <em>jeden plik o nazwie httpd.conf</em>. Omówiliśmy już najważniejsze elementy tego pliku konfiguracyjnego. W poniższych przykładach do testów wykorzystano wersję serwera Apache o numerze EasyPhp, a zatem również jej plik konfiguracyjny. W tym pliku <em>DocumentRoot</em>, oznaczający katalog główny drzewa stron internetowych, to <em>e:\program files\easyphp\www</em>.</p>
+<p><span id="toc67828573" name="toc67828573" class="odt-bookmark-anchor"></span>
+<span id="toc57014804" name="toc57014804" class="odt-bookmark-anchor"></span>
+<span id="toc18463289" name="toc18463289" class="odt-bookmark-anchor"></span>
+<span id="toc14772384" name="toc14772384" class="odt-bookmark-anchor"></span></p>
+<h3 id="1082-link-php-apache">10.8.2. <span style="color: #4f81bd">Link PHP – Apache</span></h3>
+<p>Aby przeprowadzić test, należy utworzyć plik <strong>intro.php</strong> zawierający wyłącznie następujący wiersz:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-55-1" name="__codelineno-55-1" href="#__codelineno-55-1"></a>&lt;? phpinfo() ?&gt;
+</code></pre></div>
+<p>i umieść go w katalogu głównym serwera Apache (<em>DocumentRoot</em> powyżej). Wywołaj adres <strong>http://localhost/intro.php</strong>. Powinna pojawić się lista informacji <em>php</em>:</p>
+<p><img src="images/100000000000028900000172D6AA302A.png" width="649" height="370" style="width:17.171cm;height:9.79cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000028900000172D6AA302A.png" /></p>
+<p>Poniższy skrypt PHP wyświetla godzinę. Spotkaliśmy się z nim już wcześniej:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-56-1" name="__codelineno-56-1" href="#__codelineno-56-1"></a>&lt;?
+<a id="__codelineno-56-2" name="__codelineno-56-2" href="#__codelineno-56-2"></a>   // czas: liczba milisekund od 01.01.1970
+<a id="__codelineno-56-3" name="__codelineno-56-3" href="#__codelineno-56-3"></a>   // „format wyświetlania daty i godziny”
+<a id="__codelineno-56-4" name="__codelineno-56-4" href="#__codelineno-56-4"></a>   // d: dzień (2 cyfry)
+<a id="__codelineno-56-5" name="__codelineno-56-5" href="#__codelineno-56-5"></a>   // m: miesiąc (2 cyfry)
+<a id="__codelineno-56-6" name="__codelineno-56-6" href="#__codelineno-56-6"></a>   // y: rok (2 cyfry)
+<a id="__codelineno-56-7" name="__codelineno-56-7" href="#__codelineno-56-7"></a>   // H: godzina 0,23
+<a id="__codelineno-56-8" name="__codelineno-56-8" href="#__codelineno-56-8"></a>   // i: minuty
+<a id="__codelineno-56-9" name="__codelineno-56-9" href="#__codelineno-56-9"></a>   // s: sekundy
+<a id="__codelineno-56-10" name="__codelineno-56-10" href="#__codelineno-56-10"></a>  print &quot;Nous sommes le &quot; . date(&quot;d/m/y H:i:s&quot;,time());
+<a id="__codelineno-56-11" name="__codelineno-56-11" href="#__codelineno-56-11"></a>?&gt;
+</code></pre></div>
+<p>Umieśćmy ten plik tekstowy w katalogu głównym serwera Apache (<em>DocumentRoot</em>) i nazwijmy go date.php. W przeglądarce wywołajmy adres <strong>http://localhost/date.php</strong> z plikiem URL. Otrzymamy następującą stronę:</p>
+<p><img src="images/10000000000000FF0000004C3C348E29.png" width="255" height="76" style="width:6.747cm;height:2.011cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FF0000004C3C348E29.png" /></p>
+<p><span id="toc67828574" name="toc67828574" class="odt-bookmark-anchor"></span>
+<span id="toc57014805" name="toc57014805" class="odt-bookmark-anchor"></span>
+<span id="toc18463290" name="toc18463290" class="odt-bookmark-anchor"></span>
+<span id="toc14772385" name="toc14772385" class="odt-bookmark-anchor"></span></p>
+<h3 id="1083-link-perl-apache">10.8.3. <span style="color: #4f81bd">Link PERL-APACHE</span></h3>
+<p>Został on utworzony za pomocą wiersza o postaci: <em>ScriptAlias /cgi-bin/ &quot;E:/Program Files/EasyPHP/cgi-bin/&quot;</em> z pliku <strong>&lt;apache&gt;\conf\httpd.conf</strong>. Jego składnia to     <strong><mark style="background-color: #ffe994">ScriptAlias /cgi-bin/ &quot;&lt;cgi-bin&gt;&quot;, </mark></strong>gdzie <strong>&lt;cgi-bin&gt;</strong> to folder, w którym można umieścić skrypty CGI. CGI (Common Gateway Interface) to standard komunikacji między serwerem WEB a aplikacjami. Klient żąda od serwera WWW dynamicznej strony, c.a.d, czyli strony wygenerowanej przez program. Serwer WEB musi zatem poprosić program o wygenerowanie strony. CGI definiuje komunikację między serwerem a programem, w szczególności sposób przekazywania informacji między tymi dwoma podmiotami. W razie potrzeby zmień wiersz <em>ScriptAlias /cgi-bin/ na „&lt;cgi-bin&gt;”</em> i uruchom ponownie serwer Apache. Następnie przeprowadź następujący test:</p>
+<ol>
+  <li>Napisz skrypt:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-57-1" name="__codelineno-57-1" href="#__codelineno-57-1"></a>#!c:\perl\bin\perl.exe
+<a id="__codelineno-57-2" name="__codelineno-57-2" href="#__codelineno-57-2"></a>
+<a id="__codelineno-57-3" name="__codelineno-57-3" href="#__codelineno-57-3"></a># skrypt PERL wyświetlający godzinę
+<a id="__codelineno-57-4" name="__codelineno-57-4" href="#__codelineno-57-4"></a>
+<a id="__codelineno-57-5" name="__codelineno-57-5" href="#__codelineno-57-5"></a># moduły
+<a id="__codelineno-57-6" name="__codelineno-57-6" href="#__codelineno-57-6"></a>use strict;
+<a id="__codelineno-57-7" name="__codelineno-57-7" href="#__codelineno-57-7"></a>
+<a id="__codelineno-57-8" name="__codelineno-57-8" href="#__codelineno-57-8"></a># program
+<a id="__codelineno-57-9" name="__codelineno-57-9" href="#__codelineno-57-9"></a>my ($secondes,$minutes,$heure)=localtime(time);
+<a id="__codelineno-57-10" name="__codelineno-57-10" href="#__codelineno-57-10"></a>print <span class="err">&lt;</span><span class="p">&lt;</span><span class="nt">FINHTML</span>
+<a id="__codelineno-57-11" name="__codelineno-57-11" href="#__codelineno-57-11"></a><span class="na">Content-Type:</span> <span class="na">text</span><span class="err">/</span><span class="na">html</span>
+<a id="__codelineno-57-12" name="__codelineno-57-12" href="#__codelineno-57-12"></a>
+<a id="__codelineno-57-13" name="__codelineno-57-13" href="#__codelineno-57-13"></a><span class="err">&lt;</span><span class="na">html</span><span class="p">&gt;</span>
+<a id="__codelineno-57-14" name="__codelineno-57-14" href="#__codelineno-57-14"></a> <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-57-15" name="__codelineno-57-15" href="#__codelineno-57-15"></a>  <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>heure<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-57-16" name="__codelineno-57-16" href="#__codelineno-57-16"></a> <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-57-17" name="__codelineno-57-17" href="#__codelineno-57-17"></a> <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-57-18" name="__codelineno-57-18" href="#__codelineno-57-18"></a>  <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Il est $heure:$minutes:$secondes<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+<a id="__codelineno-57-19" name="__codelineno-57-19" href="#__codelineno-57-19"></a> <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-57-20" name="__codelineno-57-20" href="#__codelineno-57-20"></a>FINHTML
+<a id="__codelineno-57-21" name="__codelineno-57-21" href="#__codelineno-57-21"></a>;
+</code></pre></div>
+<ol>
+  <li>Umieść ten skrypt w katalogu <i>&lt;cgi-bin&gt;\heure.pl</i>, gdzie <i>&lt;cgi-bin&gt; </i>to katalog, w którym mogą znajdować się skrypty CGI (patrz <i>httpd.conf</i>). Pierwszy wiersz <i>#!c:\perl\bin\perl.exe </i>określa ścieżkę do pliku wykonywalnego <i>perl.exe</i>. W razie potrzeby należy go zmodyfikować.
+  </li>
+  <li>Uruchom serwer Apache, jeśli jeszcze tego nie zrobiono
+  </li>
+  <li>W przeglądarce należy wywołać plik URL <i>pod adresem http://localhost/cgi-bin/heure.pl</i>. Wyświetli się następująca strona:
+  </li>
+</ol>
+
+<p><img src="images/10000000000000E90000005AE3481F09.png" width="233" height="90" style="width:6.165cm;height:2.381cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E90000005AE3481F09.png" /></p>
+<p><span id="toc67828575" name="toc67828575" class="odt-bookmark-anchor"></span>
+<span id="toc57014806" name="toc57014806" class="odt-bookmark-anchor"></span>
+<span id="toc18463291" name="toc18463291" class="odt-bookmark-anchor"></span>
+<span id="toc14772386" name="toc14772386" class="odt-bookmark-anchor"></span></p>
+<h2 id="109-serwer-pws">10.9. <span style="color: #4f81bd">Serwer PWS</span></h2>
+<p><span id="toc67828576" name="toc67828576" class="odt-bookmark-anchor"></span>
+<span id="toc57014807" name="toc57014807" class="odt-bookmark-anchor"></span>
+<span id="toc18463292" name="toc18463292" class="odt-bookmark-anchor"></span>
+<span id="toc14772387" name="toc14772387" class="odt-bookmark-anchor"></span></p>
+<h3 id="1091-instalacja-serwera-t">10.9.1. <span style="color: #4f81bd">Instalacja serwera t</span></h3>
+<p>Serwer PWS (Personal Web Server) jest osobistą wersją serwera IIS (Internet Information Server) firmy Microsoft. Ten ostatni jest dostępny na komputerach z systemem NT i 2000. Na komputerach z systemem Windows 9x serwer PWS jest zazwyczaj dostępny w pakiecie instalacyjnym przeglądarki Internet Explorer. Nie jest on jednak instalowany domyślnie. Należy przeprowadzić instalację niestandardową IE i zaznaczyć opcję instalacji PWS. Jest on również dostępny w pakiecie <em>NT 4.0 Option Pack dla systemu Windows 95</em>.</p>
+<p><span id="toc67828577" name="toc67828577" class="odt-bookmark-anchor"></span>
+<span id="toc57014808" name="toc57014808" class="odt-bookmark-anchor"></span>
+<span id="toc18463293" name="toc18463293" class="odt-bookmark-anchor"></span>
+<span id="toc14772388" name="toc14772388" class="odt-bookmark-anchor"></span></p>
+<h3 id="1092-wstepne-testy">10.9.2. <span style="color: #4f81bd">Wstępne testy</span></h3>
+<p>Katalogiem głównym stron internetowych serwera PWS jest <em>„dysk:\inetpub\wwwroot”,</em> gdzie <em>„dysk”</em> oznacza dysk, na którym zainstalowano program PWS. W dalszej części zakładamy, że jest to dysk D. Zatem adres URL <em>http://machine/rep1/page1.html</em> będzie odpowiadał plikowi <em>d:\inetpub\wwwroot\rep1\page1.html</em>. Serwer PWS interpretuje każdy plik z rozszerzeniem <strong>.asp</strong> (Active Server Pages) jako skrypt, który musi wykonać w celu wygenerowania strony HTML. PWS domyślnie działa na porcie 80. Serwer WWW Apache również... Jeśli więc korzystasz z obu serwerów, musisz zatrzymać Apache, aby móc pracować z PWS. Innym rozwiązaniem jest skonfigurowanie serwera Apache tak, aby działał na innym porcie. W pliku konfiguracyjnym Apache’a należy zatem zastąpić wiersz <mark style="background-color: #ffe994">„Port 80</mark>” na <mark style="background-color: #ffe994">„Port 81</mark>”. Serwer Apache będzie odtąd działał na porcie 81 i będzie można z niego korzystać jednocześnie z PWS. Jeśli uruchomiono PWS, a następnie wywołano adres http://localhost, wyświetli się strona podobna do poniższej:</p>
+<p><img src="images/10000000000001F3000000D2F165A6EC.png" width="499" height="210" style="width:13.203cm;height:5.556cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F3000000D2F165A6EC.png" /></p>
+<p><span id="toc67828578" name="toc67828578" class="odt-bookmark-anchor"></span>
+<span id="toc57014809" name="toc57014809" class="odt-bookmark-anchor"></span>
+<span id="toc18463294" name="toc18463294" class="odt-bookmark-anchor"></span>
+<span id="toc14772389" name="toc14772389" class="odt-bookmark-anchor"></span></p>
+<h3 id="1093-link-php-pws">10.9.3. <span style="color: #4f81bd">Link PHP – PWS</span></h3>
+<ol>
+  <li>Poniżej znajduje się plik <b>.reg </b>służący do modyfikacji rejestru. Należy dwukrotnie kliknąć ten plik, aby wprowadzić zmiany w rejestrze. W tym przypadku wymagany plik <i>dll </i>znajduje się w <i>pliku d:\php4 </i>wraz z plikiem wykonywalnym php. W razie potrzeby należy wprowadzić zmiany. Znaki \ w ścieżce do biblioteki DLL należy podwoić.
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-58-1" name="__codelineno-58-1" href="#__codelineno-58-1"></a>REGEDIT4
+<a id="__codelineno-58-2" name="__codelineno-58-2" href="#__codelineno-58-2"></a>
+<a id="__codelineno-58-3" name="__codelineno-58-3" href="#__codelineno-58-3"></a>[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\w3svc\parameters\Script Map]
+<a id="__codelineno-58-4" name="__codelineno-58-4" href="#__codelineno-58-4"></a>&quot;.php&quot;=&quot;d:\\php4\\php4isapi.dll&quot;
+</code></pre></div>
+<ol>
+  <li>Uruchom ponownie komputer, aby zmiany w rejestrze zostały uwzględnione.
+  </li>
+</ol>
+
+<ol>
+  <li>Utwórz folder <b>php </b>w <i>d:\inetpub\wwwroot, </i>który jest katalogiem głównym serwera PWS. Następnie uruchom PWS i przejdź do zakładki „Zaawansowane”. Kliknij przycisk „Dodaj”, aby utworzyć folder wirtualny:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-59-1" name="__codelineno-59-1" href="#__codelineno-59-1"></a>Répertoire/Parcourir : d:\inetpub\wwwroot\php
+<a id="__codelineno-59-2" name="__codelineno-59-2" href="#__codelineno-59-2"></a>Alias : php
+<a id="__codelineno-59-3" name="__codelineno-59-3" href="#__codelineno-59-3"></a>Cocher la case exécuter.
+</code></pre></div>
+<ol>
+  <li>Potwierdź zmiany i uruchom ponownie PWS. Umieść w <i>d:\inetpub\wwwroot\php </i>plik <b>intro.php </b>zawierający wyłącznie następujący wiersz:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-60-1" name="__codelineno-60-1" href="#__codelineno-60-1"></a>&lt;? phpinfo() ?&gt;
+</code></pre></div>
+<ol>
+  <li>Poproś serwer PWS o plik URL<i> http://localhost/php/intro.php</i>. Powinna pojawić się lista informacji PHP już wyświetlanych przez Apache.
+  </li>
+</ol>
+
+<p><span id="toc67828579" name="toc67828579" class="odt-bookmark-anchor"></span>
+<span id="toc57014810" name="toc57014810" class="odt-bookmark-anchor"></span>
+<span id="toc18463295" name="toc18463295" class="odt-bookmark-anchor"></span>
+<span id="toc14772390" name="toc14772390" class="odt-bookmark-anchor"></span></p>
+<h2 id="1010-tomcat-serwlety-java-i-strony-jsp-java-server-pages">10.10. <span style="color: #4f81bd">Tomcat: serwlety Java i strony JSP (Java Server Pages)</span></h2>
+<p>Tomcat to serwer WWW umożliwiający generowanie stron HTML za pomocą serwletów (programów Java uruchamianych przez serwer WWW) lub stron JSP (Java Server Pages), czyli stron łączących kod Java z kodem HTML. Jest to odpowiednik stron ASP (Active Server Pages) serwera IIS/PWS firmy Microsoft, gdzie łączy się kod VBScript lub JavaScript z kodem HTML.</p>
+<p><span id="toc67828580" name="toc67828580" class="odt-bookmark-anchor"></span>
+<span id="toc57014811" name="toc57014811" class="odt-bookmark-anchor"></span>
+<span id="toc18463296" name="toc18463296" class="odt-bookmark-anchor"></span>
+<span id="toc14772391" name="toc14772391" class="odt-bookmark-anchor"></span></p>
+<h3 id="10101-instalacja">10.10.1. <span style="color: #4f81bd">Instalacja</span></h3>
+<p>Tomcat jest dostępny pod adresem URL: <strong>http://jakarta.apache.org.</strong>  Pobieramy plik instalacyjny .exe. Po uruchomieniu programu najpierw pojawia się informacja, jakiej wersji JDK zostanie użyta. Tomcat potrzebuje bowiem JDK do zainstalowania się, a następnie do kompilacji i uruchamiania serwletów Java. Dlatego przed instalacją Tomcata należy zainstalować wersję Java o numerze JDK. Zalecana jest najnowsza wersja JDK. Instalacja utworzy katalog &lt;tomcat&gt;:</p>
+<p><img src="images/10000000000000AC000000AA46B5972C.png" width="172" height="170" style="width:4.551cm;height:4.498cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000AC000000AA46B5972C.png" /></p>
+<p>polega po prostu na rozpakowaniu tego archiwum do katalogu. Należy wybrać katalog, którego ścieżka zawiera wyłącznie nazwy bez spacji (na przykład nie „Program Files”), ponieważ w procesie instalacji Tomcata występuje błąd. Można na przykład wybrać C:\tomcat lub D:\tomcat. Nazwijmy ten katalog <strong>&lt;tomcat&gt;</strong>. Znajdziemy w nim folder o nazwie <strong>jakarta-tomcat,</strong> a w nim następującą strukturę katalogów:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-61-1" name="__codelineno-61-1" href="#__codelineno-61-1"></a>LOGS           &lt;REP&gt;        15/11/00   9:04 logs
+<a id="__codelineno-61-2" name="__codelineno-61-2" href="#__codelineno-61-2"></a>LICENSE              2 876  18/04/00  15:56 LICENSE
+<a id="__codelineno-61-3" name="__codelineno-61-3" href="#__codelineno-61-3"></a>CONF           &lt;REP&gt;        15/11/00   8:53 conf
+<a id="__codelineno-61-4" name="__codelineno-61-4" href="#__codelineno-61-4"></a>DOC            &lt;REP&gt;        15/11/00   8:53 doc
+<a id="__codelineno-61-5" name="__codelineno-61-5" href="#__codelineno-61-5"></a>LIB            &lt;REP&gt;        15/11/00   8:53 lib
+<a id="__codelineno-61-6" name="__codelineno-61-6" href="#__codelineno-61-6"></a>SRC            &lt;REP&gt;        15/11/00   8:53 src
+<a id="__codelineno-61-7" name="__codelineno-61-7" href="#__codelineno-61-7"></a>WEBAPPS        &lt;REP&gt;        15/11/00   8:53 webapps
+<a id="__codelineno-61-8" name="__codelineno-61-8" href="#__codelineno-61-8"></a>BIN            &lt;REP&gt;        15/11/00   8:53 bin
+<a id="__codelineno-61-9" name="__codelineno-61-9" href="#__codelineno-61-9"></a>WORK           &lt;REP&gt;        15/11/00   9:04 work
+</code></pre></div>
+<p><span id="toc67828581" name="toc67828581" class="odt-bookmark-anchor"></span>
+<span id="toc57014812" name="toc57014812" class="odt-bookmark-anchor"></span>
+<span id="toc18463297" name="toc18463297" class="odt-bookmark-anchor"></span>
+<span id="toc14772392" name="toc14772392" class="odt-bookmark-anchor"></span></p>
+<h3 id="10102-uruchamianiezamykanie-serwera-www-tomcat">10.10.2. <span style="color: #4f81bd">Uruchamianie/zamykanie serwera WWW Tomcat</span></h3>
+<p>Tomcat to serwer WWW, podobnie jak Apache czy PWS. Aby go uruchomić, można skorzystać z linków w menu programów:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-62-1" name="__codelineno-62-1" href="#__codelineno-62-1"></a>Start Tomcat
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">aby uruchomić Tomcat</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-63-1" name="__codelineno-63-1" href="#__codelineno-63-1"></a>Stop Tomcat
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">do jego zatrzymania</div></td></tr></table>
+
+<p>Po uruchomieniu Tomcata pojawia się okno DOS z następującą treścią:</p>
+<p><img src="images/10000000000001300000006238751BC5.png" width="304" height="98" style="width:8.043cm;height:2.593cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001300000006238751BC5.png" /></p>
+<p>Okno DOS-a można zminimalizować. Będzie ono widoczne tak długo, jak długo Tomcat będzie aktywny. Następnie można przejść do pierwszych testów. Serwer WWW Tomcat działa na porcie 8080. Po uruchomieniu Tomcata należy otworzyć przeglądarkę internetową i wpisać adres <strong>http://localhost:8080</strong>. Powinna pojawić się następująca strona:</p>
+<p><img src="images/10000000000001930000011E74DBF1C6.png" width="403" height="286" style="width:10.663cm;height:7.567cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001930000011E74DBF1C6.png" /></p>
+<p>Kliknij link <strong>„Servlet Examples</strong>”:</p>
+<p><img src="images/10000000000002750000009DD0BB5A7B.png" width="604" height="151" style="width:15.991cm;height:3.992cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002750000009DD0BB5A7B.png" /></p>
+<p>Kliknij link <em>Execute</em> na stronie <em>RequestParameters,</em> a następnie link na stronie <em>Source</em>. Uzyskasz w ten sposób wstępny wgląd w to, czym jest serwlet Java. To samo możesz zrobić, korzystając z linków na stronach JSP.</p>
+<p>Aby zatrzymać Tomcat, należy użyć linku <em>„Stop Tomcat”</em> w menu programów.</p>
+<p><span id="toc67828582" name="toc67828582" class="odt-bookmark-anchor"></span>
+<span id="toc57014813" name="toc57014813" class="odt-bookmark-anchor"></span>
+<span id="toc18463298" name="toc18463298" class="odt-bookmark-anchor"></span>
+<span id="toc14772393" name="toc14772393" class="odt-bookmark-anchor"></span></p>
+<h2 id="1011-jbuilder">10.11. <span style="color: #4f81bd">Jbuilder</span></h2>
+<p>JBuilder to środowisko programistyczne do tworzenia aplikacji Java. Do tworzenia serwletów Java, w których nie ma interfejsów graficznych, posiadanie takiego środowiska nie jest konieczne. Wystarczy edytor tekstu i JDK. Jednak JBuilder oferuje kilka dodatkowych zalet w porównaniu z poprzednią metodą:</p>
+<ul>
+  <li>łatwość debugowania: kompilator sygnalizuje błędne linie w programie i łatwo jest do nich przejść
+  </li>
+  <li>sugestie kodu: podczas korzystania z obiektu Java, JBuilder wyświetla na bieżąco listę jego właściwości i metod. Jest to bardzo przydatne, biorąc pod uwagę, że większość obiektów Java posiada bardzo wiele właściwości i metod, które trudno zapamiętać.
+  </li>
+</ul>
+
+<p>JBuilder można znaleźć na stronie <strong>http://www.borland.com/jbuilder</strong>. Aby uzyskać oprogramowanie, należy wypełnić formularz. Klucz aktywacyjny jest wysyłany pocztą elektroniczną. Aby zainstalować JBuilder 7, postępowano na przykład w następujący sposób:</p>
+<ul>
+  <li>pobrano trzy pliki ZIP: z aplikacją, dokumentacją oraz przykładami. Każdy z tych plików ZIP ma osobny link na stronie JBuilder.
+  </li>
+  <li>Najpierw zainstalowano aplikację, następnie dokumentację, a na końcu przykłady
+  </li>
+  <li>przy pierwszym uruchomieniu aplikacji wymagany jest klucz aktywacyjny: jest to klucz, który został Państwu przesłany pocztą elektroniczną. W wersji 7 klucz ten stanowi w rzeczywistości całą treść pliku tekstowego, który można umieścić na przykład w folderze instalacyjnym JB7. W momencie pojawienia się prośby o klucz należy wskazać ten plik. Po wykonaniu tej czynności klucz nie będzie już ponownie wymagany.
+  </li>
+</ul>
+
+<p>Aby korzystać z programu JBuilder do tworzenia serwletów Java, należy wprowadzić kilka przydatnych ustawień. Wersja zwana „Jbuilder personal” jest bowiem wersją okrojoną, która nie zawiera wszystkich klas niezbędnych do tworzenia aplikacji internetowych w języku Java. Można skonfigurować JBuilder tak, aby korzystał z bibliotek klas dostarczanych przez Tomcat. Należy postępować w następujący sposób:</p>
+<ul>
+  <li>uruchom JBuilder
+  </li>
+</ul>
+
+<p><img src="images/1000000000000336000000C712E719CB.png" width="680" height="165" style="width:17.979cm;height:4.353cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000336000000C712E719CB.png" /></p>
+<ul>
+  <li>włączyć opcję <i>Tools/Configure JDKs</i>
+  </li>
+</ul>
+
+<p><img src="images/1000000000000348000000FC3E5ED2E5.png" width="680" height="204" style="width:17.979cm;height:5.398cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000348000000FC3E5ED2E5.png" /></p>
+<p>W sekcji <em>„JDK Settings</em>” powyżej w polu <em>„Name</em>” zazwyczaj widnieje wartość „JDK 1.3.1”. Jeśli posiadasz nowszą wersję JDK, użyj przycisku <em>Change,</em> aby wskazać katalog instalacyjny tej wersji. Powyżej wskazano katalog <em>E:\Program Files\jdk14</em>, w którym zainstalowano wersję JDK 1.4. Od tej pory JBuilder będzie korzystać z tej wersji JDK do kompilacji i uruchamiania. W sekcji (Klasy, Źródło, Dokumentacja) znajduje się lista wszystkich bibliotek klas, które będą przeszukiwane przez JBuilder – w tym przypadku są to klasy z JDK 1.4. Klasy z tej biblioteki nie wystarczają do tworzenia aplikacji internetowych w Javie. Aby dodać inne biblioteki klas, należy użyć przycisku <em>Add</em> i wskazać dodatkowe pliki <em>.jar,</em> z których chcemy korzystać. Pliki .jar to biblioteki klas. Tomcat 4.x zawiera wszystkie biblioteki klas niezbędne do tworzenia aplikacji internetowych. Znajdują się one w <em>katalogu &lt;tomcat&gt;\common\lib,</em> gdzie <em>&lt;tomcat&gt;</em> to katalog instalacyjny Tomcata:</p>
+<p><img src="images/100000000000028D0000010D9D0A86D8.png" width="653" height="269" style="width:17.277cm;height:7.117cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000028D0000010D9D0A86D8.png" /></p>
+<p>Za pomocą przycisku <em>Add</em> dodamy te biblioteki, jedna po drugiej, do listy bibliotek przeszukiwanych przez JBuilder:</p>
+<p><img src="images/100000000000021700000114277D4A9F.png" width="535" height="276" style="width:14.155cm;height:7.303cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021700000114277D4A9F.png" /></p>
+<p>Od tej chwili można kompilować programy Java zgodne ze standardem J2EE, w szczególności serwlety Java. JBuilder służy wyłącznie do kompilacji, natomiast wykonanie jest później zapewniane przez Tomcat zgodnie z zasadami wyjaśnionymi w ramach kursu.</p>
+<p><span id="toc67828583" name="toc67828583" class="odt-bookmark-anchor"></span></p>
+<h2 id="1012-serwer-www-cassini">10.12. <span style="color: #4f81bd">Serwer WWW Cassini</span></h2>
+<p>Do pracy z platformą .NET firmy Microsoft można wykorzystać serwer WWW Cassini. Jest on dostępny za pośrednictwem innego produktu o nazwie [WebMatrix], który stanowi bezpłatne środowisko programistyczne do tworzenia stron internetowych na platformach .NET, dostępne pod adresem: </p>
+<p><img src="images/100000000000027700000130BF83E1F5.png" width="631" height="304" style="width:16.695cm;height:8.043cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000027700000130BF83E1F5.png" /></p>
+<p>Należy dokładnie postępować zgodnie z instrukcją instalacji produktu:</p>
+<ul>
+  <li>pobierz i zainstaluj platformę .NET (wersja 1.1 z marca 2004 r.)
+  </li>
+  <li>pobierz i zainstaluj WebMatrix
+  </li>
+  <li>pobierz i zainstaluj MSDE (Microsoft Data Engine), który jest ograniczoną wersją serwera SQL.
+  </li>
+</ul>
+
+<p>Po zakończeniu instalacji produkt [WebMatrix] będzie dostępny w liście zainstalowanych programów:</p>
+<p><img src="images/1000000000000196000000573DB796C0.png" width="406" height="87" style="width:10.742cm;height:2.302cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000196000000573DB796C0.png" /></p>
+<p>Link [ASP.NET] Web Matrix uruchamia wersję rozwojową IDE z wersji ASP.NET:</p>
+<p><img src="images/100000000000022E00000197561B2721.png" width="558" height="407" style="width:14.764cm;height:10.769cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022E00000197561B2721.png" /></p>
+<p>Link [Class Browser] uruchamia narzędzie do przeglądania klas .NET:</p>
+<p><img src="images/1000000000000207000000C4C12F91AA.png" width="519" height="196" style="width:13.732cm;height:5.186cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000207000000C4C12F91AA.png" /></p>
+<p>Aby przetestować instalację, uruchommy [WebMatrix]:</p>
+<p>42</p>
+<p><img src="images/1000000000000207000001C06E62C4DC.png" width="519" height="448" style="width:13.732cm;height:11.853cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000207000001C06E62C4DC.png" /></p>
+<p>Podczas pierwszego uruchomienia [WebMatrix] pyta o parametry nowego projet.C – jest to jego domyślna konfiguracja. Można go skonfigurować tak, aby to okno dialogowe nie pojawiało się przy uruchomieniu. Osiągamy to za pomocą opcji [File/New File]. [WebMatrix] umożliwia tworzenie szkieletów dla różnych aplikacji internetowych. Powyżej w punkcie (1) określiliśmy, że chcemy utworzyć aplikację [ASP.ET Page], która jest stroną internetową. W punkcie (2) wskazujemy folder, w którym zostanie umieszczona ta strona internetowa. W punkcie (3) podajemy nazwę strony. Musi ona mieć rozszerzenie .aspx. Wreszcie w punkcie (4) określamy, że chcemy pracować w języku VB.NET, przy czym [WebMatrix] obsługuje również języki C# i J#.</p>
+<p>Po wykonaniu tych czynności [WebMatrix] wyświetla stronę edycji pliku [demo1.aspx]. Umieszczamy w niej następujący kod:</p>
+<p><img src="images/100000000000012D00000079AF7637E9.png" width="301" height="121" style="width:7.964cm;height:3.201cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012D00000079AF7637E9.png" /></p>
+<ul>
+  <li>Zakładka [Design] pozwala „narysować” stronę internetową, którą chcemy stworzyć. Działa to tak samo jak w przypadku IDE służącego do tworzenia aplikacji dla systemu Windows.
+  </li>
+  <li>Projekt graficzny strony internetowej w [Design] wygeneruje kod HTML w zakładce [HTML]
+  </li>
+  <li>Strona internetowa może zawierać elementy sterujące generujące zdarzenia, na które należy zareagować, na przykład przycisk. Zdarzenia te będą obsługiwane przez kod VB.NET, który zostanie umieszczony w zakładce [Code]
+  </li>
+  <li>ostatecznie plik demo1.aspx jest plikiem tekstowym łączącym kod HTML i kod VB.NET, będącym wynikiem projektu graficznego wykonanego w [Design], kodu HTML, który można było ręcznie dodać w pliku [HTML], oraz kodu VB.NET umieszczonego w pliku [Code]. Cały plik jest dostępny w zakładce [All].
+  </li>
+  <li>Doświadczony programista ASP.ET może utworzyć plik demo1.aspx bezpośrednio w edytorze tekstowym, bez pomocy żadnego pliku IDE.
+  </li>
+</ul>
+
+<p>Wybierzmy opcję [All]. Widzimy, że [WebMatrix] wygenerował już kod:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-64-1" name="__codelineno-64-1" href="#__codelineno-64-1"></a><span class="err">&lt;</span>%@ Page Language=&quot;VB&quot; %&gt;
+<a id="__codelineno-64-2" name="__codelineno-64-2" href="#__codelineno-64-2"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-64-3" name="__codelineno-64-3" href="#__codelineno-64-3"></a>
+<a id="__codelineno-64-4" name="__codelineno-64-4" href="#__codelineno-64-4"></a><span class="w">    </span><span class="s1">&#39; Wstaw tutaj kod strony</span>
+<a id="__codelineno-64-5" name="__codelineno-64-5" href="#__codelineno-64-5"></a><span class="s1">    &#39;</span>
+<a id="__codelineno-64-6" name="__codelineno-64-6" href="#__codelineno-64-6"></a>
+<a id="__codelineno-64-7" name="__codelineno-64-7" href="#__codelineno-64-7"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-64-8" name="__codelineno-64-8" href="#__codelineno-64-8"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-64-9" name="__codelineno-64-9" href="#__codelineno-64-9"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-64-10" name="__codelineno-64-10" href="#__codelineno-64-10"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-64-11" name="__codelineno-64-11" href="#__codelineno-64-11"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-64-12" name="__codelineno-64-12" href="#__codelineno-64-12"></a>    <span class="p">&lt;</span><span class="nt">form</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-64-13" name="__codelineno-64-13" href="#__codelineno-64-13"></a>        <span class="cm">&lt;!-- Wstaw tutaj treść --&gt;</span>
+<a id="__codelineno-64-14" name="__codelineno-64-14" href="#__codelineno-64-14"></a>    <span class="p">&lt;/</span><span class="nt">form</span><span class="p">&gt;</span>
+<a id="__codelineno-64-15" name="__codelineno-64-15" href="#__codelineno-64-15"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-64-16" name="__codelineno-64-16" href="#__codelineno-64-16"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Nie będziemy tutaj próbować wyjaśniać tego kodu. Przekształcamy go w następujący sposób:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-65-1" name="__codelineno-65-1" href="#__codelineno-65-1"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-65-2" name="__codelineno-65-2" href="#__codelineno-65-2"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-65-3" name="__codelineno-65-3" href="#__codelineno-65-3"></a>    <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Démo asp.net <span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-65-4" name="__codelineno-65-4" href="#__codelineno-65-4"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-65-5" name="__codelineno-65-5" href="#__codelineno-65-5"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-65-6" name="__codelineno-65-6" href="#__codelineno-65-6"></a>    Il est <span class="err">&lt;</span>% =Date.Now.ToString(&quot;hh:mm:ss&quot;) %&gt;
+<a id="__codelineno-65-7" name="__codelineno-65-7" href="#__codelineno-65-7"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-65-8" name="__codelineno-65-8" href="#__codelineno-65-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Powyższy kod stanowi połączenie kodu HTML oraz kodu VB.NET. Został on umieszczony w tagach &lt;% ... %&gt;. Aby wykonać ten kod, używamy opcji [View/Start]. [WebMatrix] uruchamia wówczas serwer WWW Cassini, jeśli nie jest on jeszcze uruchomiony </p>
+<p><img src="images/10000000000001BE0000012C81C4137D.png" width="446" height="300" style="width:11.8cm;height:7.938cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001BE0000012C81C4137D.png" /></p>
+<p>Można zaakceptować wartości domyślne proponowane w tym oknie dialogowym i wybrać opcję [Start]. Serwer WWW jest teraz aktywny. [WebMatrix] uruchomi następnie domyślną przeglądarkę na komputerze, na którym się znajduje, i wyświetli stronę URL http://localhost:8080/demo1.aspx:</p>
+<p><img src="images/10000000000001D60000006273BDCF3F.png" width="470" height="98" style="width:12.435cm;height:2.593cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D60000006273BDCF3F.png" /></p>
+<p>Serwer Cassini można używać poza [WebMatrix]. Plik wykonywalny serwera znajduje się w &lt;WebMatrix&gt;\&lt;wersja&gt;\WebServer.exe, gdzie &lt;WebMatrix&gt; to katalog instalacyjny [WebMatrix], a &lt;version&gt; to numer wersji:</p>
+<p><img src="images/10000000000001750000011B3CCCC791.png" width="373" height="283" style="width:9.869cm;height:7.488cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001750000011B3CCCC791.png" /></p>
+<p>Otwórzmy okno wiersza poleceń i przejdźmy do folderu serwera Cassini:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-66-1" name="__codelineno-66-1" href="#__codelineno-66-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;dir
+<a id="__codelineno-66-2" name="__codelineno-66-2" href="#__codelineno-66-2"></a>...
+<a id="__codelineno-66-3" name="__codelineno-66-3" href="#__codelineno-66-3"></a>29/05/2003  11:00               53 248 WebServer.exe
+<a id="__codelineno-66-4" name="__codelineno-66-4" href="#__codelineno-66-4"></a>...
+</code></pre></div>
+<p>Uruchommy program [WebServer.exe] bez żadnych parametrów:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-67-1" name="__codelineno-67-1" href="#__codelineno-67-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;webserver
+</code></pre></div>
+<p>Pojawi się okno pomocy:</p>
+<p><img src="images/10000000000001E20000014D867BCBA8.png" width="482" height="333" style="width:12.753cm;height:8.811cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E20000014D867BCBA8.png" /></p>
+<p>Aplikacja [WebServer], zwana również serwerem internetowym Cassini, obsługuje trzy parametry:</p>
+<ul>
+  <li><b>/port</b>: numer portu serwisu internetowego. Może to być dowolna wartość. Domyślnie jest to 80
+  </li>
+  <li><b>/path</b>: fizyczna ścieżka do folderu na dysku
+  </li>
+  <li><b>/vpath</b>: folder wirtualny powiązany z poprzednim folderem fizycznym. Należy zwrócić uwagę, że składnia nie brzmi /path=ścieżka, ale /vpath:ścieżka, w przeciwieństwie do tego, co podano w powyższym oknie pomocy.
+  </li>
+</ul>
+
+<p>Umieśćmy plik [demo1.aspx] w następującym folderze: </p>
+<p><img src="images/100000000000014A0000004F293092FD.png" width="330" height="79" style="width:8.731cm;height:2.09cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014A0000004F293092FD.png" /></p>
+<p>Powiążmy folder fizyczny [d:\data\devel\webmatrix] z folderem wirtualnym [/webmatrix]. Serwer WWW można uruchomić w następujący sposób:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-68-1" name="__codelineno-68-1" href="#__codelineno-68-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;webserver /port:100 /path:&quot;d:\data\devel\webmatrix&quot; /vpath:&quot;/webmatrix&quot;
+</code></pre></div>
+<p>Serwer Cassini jest teraz aktywny, a jego ikona pojawia się na pasku zadań. Po dwukrotnym kliknięciu na nią:</p>
+<p><img src="images/10000000000001A8000000DF096B245B.png" width="424" height="223" style="width:11.218cm;height:5.9cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A8000000DF096B245B.png" /></p>
+<p>wyświetlą się parametry uruchamiania serwera. Istnieje również możliwość zatrzymania serwera [Stop] lub ponownego uruchomienia serwera [Restart]. Po kliknięciu linku [Root URL] w przeglądarce wyświetla się katalog główny drzewa katalogów serwera:</p>
+<p><img src="images/10000000000001C3000000E9014D2A3A.png" width="451" height="233" style="width:11.933cm;height:6.165cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C3000000E9014D2A3A.png" /></p>
+<p>Przejdźmy do linku [demos]:</p>
+<p><img src="images/10000000000001D6000000E22471000D.png" width="470" height="226" style="width:12.435cm;height:5.98cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D6000000E22471000D.png" /></p>
+<p>a następnie link [demo1.aspx]:</p>
+<p><img src="images/1000000000000219000000849C35A808.png" width="537" height="132" style="width:14.208cm;height:3.493cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000219000000849C35A808.png" /></p>
+<p>Widać zatem, że jeśli fizyczny katalog P=[d:\data\devel\webmatrix] został powiązany z wirtualnym katalogiem V=[/webmatrix], a serwer działa na porcie 100, strona internetowa [demo1.aspx], znajdująca się fizycznie w [P\demos], będzie dostępna lokalnie poprzez URL i [http://localhost:100/V/demos/demo1.aspx].</p>
+<p>W tym konkretnym przypadku pokazaliśmy, że tworzenie stron internetowych ASP.NET można przeprowadzić za pomocą prostego edytora tekstu do pisania stron internetowych oraz serwera internetowego Cassini do ich testowania. Dotyczy to aplikacji o dowolnym stopniu złożoności. IDE [WebMatrix] zapewnia pewne ułatwienia w tworzeniu stron, ale są one niewielkie. Narzędzie takie jak Visual Studio.NET jest znacznie wydajniejsze, ale jest to produkt komercyjny.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Ten kurs-samouczek, napisany przez <strong>Serge'a Tahé</strong>, jest udostępniany publicznie na warunkach
+        <em>licencji Creative Commons Uznanie autorstwa – Bez wykorzystania komercyjnego –
+        Na tych samych warunkach 3.0 bez zmian</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
